@@ -1,25 +1,29 @@
-import { PackageOpen, Sparkles, TrendingUp } from 'lucide-react'
+import { Coffee, HeartHandshake, PackageOpen, Sparkles, TrendingUp, Utensils } from 'lucide-react'
 
 export const initialCustomers = [
-  { id: 'cus_001', name: 'Sophie Martin', initials: 'SM', email: 'sophie.martin@email.com', segment: 'Loyal', score: 92, spend: '$1,284', orders: 28, lastSeen: '2 days ago', tone: 'green' },
-  { id: 'cus_002', name: 'Lucas Bernard', initials: 'LB', email: 'lucas.bernard@email.com', segment: 'At risk', score: 48, spend: '$736', orders: 14, lastSeen: '19 days ago', tone: 'orange' },
-  { id: 'cus_003', name: 'Emma Dubois', initials: 'ED', email: 'emma.dubois@email.com', segment: 'Loyal', score: 88, spend: '$2,104', orders: 34, lastSeen: '4 days ago', tone: 'green' },
-  { id: 'cus_004', name: 'Thomas Petit', initials: 'TP', email: 'thomas.petit@email.com', segment: 'Inactive', score: 21, spend: '$214', orders: 5, lastSeen: '58 days ago', tone: 'red' },
-  { id: 'cus_005', name: 'Camille Leroy', initials: 'CL', email: 'camille.leroy@email.com', segment: 'New', score: 64, spend: '$408', orders: 8, lastSeen: '6 days ago', tone: 'blue' },
+  { id: 'pc6RLlbo0fFeWaVUqG2KVasfSq8Z', name: 'Margaux Mercier', initials: 'MM', email: 'margaux.mercier@loyum.com', segment: 'Loyal', score: 98, spend: '$1,398', orders: 11, lastSeen: '7 days ago', tone: 'green' },
+  { id: 'CSMCyM4CU7TgZ0ieQCwpMSW3xD3p', name: 'Inès Durand', initials: 'ID', email: 'ines.durand@loyum.com', segment: 'Loyal', score: 96, spend: '$445', orders: 10, lastSeen: '6 days ago', tone: 'green' },
+  { id: 'nImYJKL1sxnz5KucCaXruPcnSwvy', name: 'Julie Petit', initials: 'JP', email: 'julie.petit@loyum.com', segment: 'Loyal', score: 94, spend: '$788', orders: 10, lastSeen: '12 days ago', tone: 'green' },
+  { id: '4bvUmQBFO9r13kl8Bwr0RkCwwLeh', name: 'Alexis Bellurier', initials: 'AB', email: 'alexis.bellurier@loyum.com', segment: 'At risk', score: 62, spend: '$435', orders: 8, lastSeen: '20 days ago', tone: 'orange' },
+  { id: 'ykNE1wjNlN03OVxJy5mAR2JIiQzL', name: 'Hugo Morel', initials: 'HM', email: 'hugo.morel@loyum.com', segment: 'Loyal', score: 92, spend: '$481', orders: 9, lastSeen: '51 days ago', tone: 'green' },
 ]
 
 export const initialRecommendations = [
-  { id: 'rec_01', title: 'Weekend discovery bundle', category: 'Lifestyle', uplift: '+24%', reason: 'Pairs well with recent purchases across lifestyle & home categories', audience_segment: 'Growing', color: 'blue', icon: PackageOpen },
-  { id: 'rec_02', title: 'Early access: Spring edit', category: 'Fashion', uplift: '+18%', reason: 'Popular with loyal customers who purchased outerwear in the last 30 days', audience_segment: 'Loyal', color: 'coral', icon: Sparkles },
-  { id: 'rec_03', title: 'Double points on essentials', category: 'Rewards', uplift: '+14%', reason: 'Reactivates at-risk shoppers with high repeat propensity', audience_segment: 'At risk', color: 'yellow', icon: TrendingUp },
-  { id: 'rec_04', title: 'Linen weekend tote companion', category: 'Accessories', uplift: '+16%', reason: 'High basket co-occurrence with spring edit and discovery bundles', audience_segment: 'New', color: 'green', icon: PackageOpen },
+  { id: 'rec_01', title: 'Massage By Vai - Cadeau 1 (Détente Express)', category: 'Massage & Bien-être', uplift: '+28%', reason: 'Récompense bien-être plébiscitée par les clients fidèles du réseau', audience_segment: 'Loyal', color: 'blue', icon: HeartHandshake },
+  { id: 'rec_02', title: 'Café des Arts - Dégustation Café & Pâtisserie', category: 'Café & Boissons', uplift: '+24%', reason: 'Forte affinité d\'achat croisé avec la restauration et la boulangerie', audience_segment: 'Growing', color: 'coral', icon: Coffee },
+  { id: 'rec_03', title: 'Bistrot Chez Marcel - Cadeau 1 Découverte', category: 'Restauration & Gastronomie', uplift: '+21%', reason: 'Offre gourmande à fort pouvoir réactivateur pour profils en risque d\'attrition', audience_segment: 'At risk', color: 'yellow', icon: Utensils },
+  { id: 'rec_04', title: 'Yoga Studio Lotus - Séance Découverte', category: 'Yoga & Fitness', uplift: '+19%', reason: 'Passerelle bien-être idéale pour engager les nouveaux membres Loyum', audience_segment: 'New', color: 'green', icon: Sparkles },
 ]
 
 export const shopperProducts = [
-  { id: 'prod_bundle_01', name: 'Weekend discovery bundle', category: 'Lifestyle', price: 64, reason: 'Complements your recent purchases' },
-  { id: 'prod_reward_04', name: 'Double points on essentials', category: 'Rewards', price: 42.5, reason: 'Popular with your customer segment' },
-  { id: 'prod_spring_02', name: 'Spring edit overshirt', category: 'Fashion', price: 89, reason: 'Frequently bought with your saved items' },
-  { id: 'prod_home_07', name: 'Linen weekend tote', category: 'Accessories', price: 36, reason: 'A lightweight match for your basket' },
+  { id: 'iuPKdYR7osjOrU1xxDO0', name: 'Massage By Vai - Cadeau 1', category: 'Massage & Bien-être', price: 100, reason: 'Récompense détente & relaxation aux huiles' },
+  { id: 'lkhU7QNqtUPQZIqpTdU7', name: 'Café des Arts - Cadeau 1', category: 'Café & Boissons', price: 100, reason: 'Dégustation café de spécialité torréfié' },
+  { id: 's4RjAh8MFPuafjwPsept', name: 'Bistrot Chez Marcel - Cadeau 1', category: 'Restauration & Gastronomie', price: 100, reason: 'Menu du terroir fait maison' },
+  { id: 'qpXc5hcHPOEVBljOlOAE', name: 'Boulangerie Le Fournil - Cadeau 1', category: 'Boulangerie & Pâtisserie', price: 100, reason: 'Pain au levain & viennoiseries artisanales' },
+  { id: 'kMtsYfZPJpsA5w3x4Gxb', name: 'Librairie La Plume - Cadeau 1', category: 'Livres & Culture', price: 100, reason: 'Roman coup de cœur libraire & tote bag' },
+  { id: 'eSCOStSs3dErO7Qyyolq', name: 'Yoga Studio Lotus - Cadeau 1', category: 'Yoga & Fitness', price: 100, reason: 'Séance yoga Vinyasa & infusion bio' },
+  { id: 'YUNdUVw4YRw81aQ1FeBv', name: 'Fleuriste Pétales - Cadeau 1', category: 'Fleurs & Décoration', price: 100, reason: 'Bouquet de fleurs fraîches de saison' },
+  { id: 'sGY3C2eOM06dWT0y3OOB', name: 'Salon Coiffure Élégance - Cadeau 1', category: 'Coiffure & Beauté', price: 100, reason: 'Shampooing traitant, coupe & coiffage styliste' },
 ]
 
 export const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8000'

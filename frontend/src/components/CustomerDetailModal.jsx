@@ -64,12 +64,12 @@ export default function CustomerDetailModal({ customer, onClose, onQueueOffer })
             <span className="eyebrow">PREDICTED NEXT-BEST RECOMMENDATIONS</span>
             <div className="customer-recs-grid">
               {(recommendations.length > 0 ? recommendations : [
-                { product_id: 'prod_bundle_01', reason: 'Complements recent lifestyle purchases', confidence: 0.86 },
-                { product_id: 'prod_reward_04', reason: 'High reactivation propensity for RFM segment', confidence: 0.78 },
+                { product_id: 'oHBvRPOIvGrv5iFlbCBF', product_name: 'Massage By Vai', reason: 'High affinity for wellness services in network', confidence: 0.88 },
+                { product_id: 'FwD3HJoKyrbmEYYmdhQj', product_name: 'Boulangerie Le Fournil', reason: 'Co-purchased by active members in same segment', confidence: 0.82 },
               ]).map((rec, i) => (
                 <div className="cust-rec-card" key={i}>
                   <div>
-                    <strong>{rec.product_id.replace('prod_', '').replace('_', ' ').toUpperCase()}</strong>
+                    <strong>{rec.product_name || rec.title || rec.product_id.replace('prod_', '').replace('_', ' ').toUpperCase()}</strong>
                     <p>{rec.reason}</p>
                   </div>
                   <div className="cust-rec-footer">

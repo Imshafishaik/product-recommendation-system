@@ -23,7 +23,9 @@ export default function ShopperPreview({
 }) {
   const [cart, setCart] = useState([])
   const [catalog, setCatalog] = useState(shopperProducts)
-  const [selectedCustomerId, setSelectedCustomerId] = useState('cus_001')
+  const [selectedCustomerId, setSelectedCustomerId] = useState(
+    initialCustomers[0]?.customer_id || '4bvUmQBFO9r13kl8Bwr0RkCwwLeh'
+  )
   const [customers, setCustomers] = useState(initialCustomers)
   const [simulatedCheckout, setSimulatedCheckout] = useState(false)
   const [showInternalAddModal, setShowInternalAddModal] = useState(false)
@@ -50,10 +52,17 @@ export default function ShopperPreview({
     fetch(`${API_BASE}/api/v1/customers`, { headers: authHeaders() })
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
-        if (Array.isArray(data) && data.length > 0) {
-          setCustomers(data.slice(0, 10))
-        } else if (data && data.customers && data.customers.length > 0) {
-          setCustomers(data.customers.slice(0, 10))
+        const list = Array.isArray(data) ? data : (data && data.customers ? data.customers : [])
+        if (list.length > 0) {
+          const normalized = list.map((c) => ({
+            ...c,
+            id: c.customer_id || c.id,
+          }))
+          setCustomers(normalized.slice(0, 20))
+          setSelectedCustomerId((prev) => {
+            const exists = normalized.some((c) => (c.id || c.customer_id) === prev)
+            return exists ? prev : (normalized[0].customer_id || normalized[0].id)
+          })
         }
       })
       .catch(() => {})
@@ -133,15 +142,15 @@ export default function ShopperPreview({
     return 'art-lifestyle'
   }
 
-  const activeCustomer = customers.find((c) => c.id === selectedCustomerId) || customers[0]
+  const activeCustomer = customers.find((c) => (c.id || c.customer_id) === selectedCustomerId) || customers[0]
   const cartSubtotal = cart.reduce((sum, item) => sum + Number(item.price || 0), 0)
 
   const content = (
     <div className={isModal ? 'shopper-modal' : 'shopper-card-container'}>
       <header className="shopper-header">
         <div className="shopper-brand-info">
-          <span className="eyebrow">MAISON ELORA · LIVE DEMO STOREFRONT</span>
-          <h2>Personalized Checkout <span>Experience</span></h2>
+          <span className="eyebrow">LOYUM ECOSYSTEM · LIVE STOREFRONT PREVIEW</span>
+          <h2>Personalized Recommendation <span>Experience</span></h2>
         </div>
         <div className="shopper-customer-selector">
           <label htmlFor="customer-select">Target Customer:</label>
@@ -151,11 +160,14 @@ export default function ShopperPreview({
             onChange={(e) => setSelectedCustomerId(e.target.value)}
             className="shopper-customer-dropdown"
           >
-            {customers.map((c) => (
-              <option key={c.id} value={c.id}>
-                {c.name} ({c.segment || 'Customer'})
-              </option>
-            ))}
+            {customers.map((c) => {
+              const cid = c.id || c.customer_id
+              return (
+                <option key={cid} value={cid}>
+                  {c.name} ({c.segment || 'Customer'})
+                </option>
+              )
+            })}
           </select>
           <button
             type="button"

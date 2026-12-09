@@ -1,0 +1,3860 @@
+{
+  "sellers": {
+    "oHBvRPOIvGrv5iFlbCBF": {
+      "name": "Massage By Vai",
+      "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+      "rewards": [
+        {
+          "rewardId": "iuPKdYR7osjOrU1xxDO0",
+          "title": "Cadeau 1",
+          "valueYum": 100.0
+        },
+        {
+          "rewardId": "CzUZREN68k4tUNpfZ46p",
+          "title": "Cadeau 2",
+          "valueYum": 250.0
+        },
+        {
+          "rewardId": "dJQIPvjiQvlb5lZXOIgf",
+          "title": "Cadeau Premium",
+          "valueYum": 500.0
+        }
+      ]
+    },
+    "FwD3HJoKyrbmEYYmdhQj": {
+      "name": "Boulangerie Le Fournil",
+      "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+      "rewards": [
+        {
+          "rewardId": "qpXc5hcHPOEVBljOlOAE",
+          "title": "Cadeau 1",
+          "valueYum": 100.0
+        },
+        {
+          "rewardId": "toDOE5C3VEgPRqfNiIu7",
+          "title": "Cadeau 2",
+          "valueYum": 250.0
+        },
+        {
+          "rewardId": "4kkePyezaMGGqbWbad3u",
+          "title": "Cadeau Premium",
+          "valueYum": 500.0
+        }
+      ]
+    },
+    "DrppGDZuVz3GPMMicIbL": {
+      "name": "Café des Arts",
+      "mint": "JWGx5Vtxwc74ibv16qwGBTYXExSz4BR1RHssWKUmoscj",
+      "rewards": [
+        {
+          "rewardId": "lkhU7QNqtUPQZIqpTdU7",
+          "title": "Cadeau 1",
+          "valueYum": 100.0
+        },
+        {
+          "rewardId": "w7EAdnkGEiNgQI7W4E4P",
+          "title": "Cadeau 2",
+          "valueYum": 250.0
+        },
+        {
+          "rewardId": "XSKc1itTnzphAq0jT7qG",
+          "title": "Cadeau Premium",
+          "valueYum": 500.0
+        }
+      ]
+    },
+    "84IQH4GvjJRSmNtVNro2": {
+      "name": "Salon Coiffure Élégance",
+      "mint": "HZYHzw46hUvJ31Nr9hHBpVcnUc185ymzAb3vQecAU93L",
+      "rewards": [
+        {
+          "rewardId": "sGY3C2eOM06dWT0y3OOB",
+          "title": "Cadeau 1",
+          "valueYum": 100.0
+        },
+        {
+          "rewardId": "qMZVR3E9xRWpgZr1iV8B",
+          "title": "Cadeau 2",
+          "valueYum": 250.0
+        },
+        {
+          "rewardId": "H4QLl9QCGmbWuyUbmgHY",
+          "title": "Cadeau Premium",
+          "valueYum": 500.0
+        }
+      ]
+    },
+    "5kMQCtbAh7ziru8vvqMX": {
+      "name": "Librairie La Plume",
+      "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+      "rewards": [
+        {
+          "rewardId": "kMtsYfZPJpsA5w3x4Gxb",
+          "title": "Cadeau 1",
+          "valueYum": 100.0
+        },
+        {
+          "rewardId": "OLz9shdDjP62HdIzdqhj",
+          "title": "Cadeau 2",
+          "valueYum": 250.0
+        },
+        {
+          "rewardId": "mU8w5cn0u5gb16jc5Kv3",
+          "title": "Cadeau Premium",
+          "valueYum": 500.0
+        }
+      ]
+    },
+    "ecQwP1oRxxhfoPRcEtSP": {
+      "name": "Fleuriste Pétales",
+      "mint": "JNMzb69AFRmAnE5TTNbWT4EvTRzrem2wyqdRX1PLqRwz",
+      "rewards": [
+        {
+          "rewardId": "YUNdUVw4YRw81aQ1FeBv",
+          "title": "Cadeau 1",
+          "valueYum": 100.0
+        },
+        {
+          "rewardId": "iD8WOpEx9pCwB8PM1BnJ",
+          "title": "Cadeau 2",
+          "valueYum": 250.0
+        },
+        {
+          "rewardId": "PIeqHk8NdsQxXKmm9vtH",
+          "title": "Cadeau Premium",
+          "valueYum": 500.0
+        }
+      ]
+    },
+    "x0K9TGlB7Tkr69YZ8tME": {
+      "name": "Bistrot Chez Marcel",
+      "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+      "rewards": [
+        {
+          "rewardId": "s4RjAh8MFPuafjwPsept",
+          "title": "Cadeau 1",
+          "valueYum": 100.0
+        },
+        {
+          "rewardId": "fcyBFSOZsPTqlXejhWbv",
+          "title": "Cadeau 2",
+          "valueYum": 250.0
+        },
+        {
+          "rewardId": "jVWsdRTQOHuMUHvi8wsL",
+          "title": "Cadeau Premium",
+          "valueYum": 500.0
+        }
+      ]
+    },
+    "MNveRulwhmSG1MSOXLTA": {
+      "name": "Yoga Studio Lotus",
+      "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+      "rewards": [
+        {
+          "rewardId": "eSCOStSs3dErO7Qyyolq",
+          "title": "Cadeau 1",
+          "valueYum": 100.0
+        },
+        {
+          "rewardId": "z7MbHiOpJ6R0JEDKyTmv",
+          "title": "Cadeau 2",
+          "valueYum": 250.0
+        },
+        {
+          "rewardId": "0k6ScHdsTsZ8RgifcFmC",
+          "title": "Cadeau Premium",
+          "valueYum": 500.0
+        }
+      ]
+    }
+  },
+  "users": {
+    "4bvUmQBFO9r13kl8Bwr0RkCwwLeh": {
+      "name": "Alexis Bellurier"
+    },
+    "pc6RLlbo0fFeWaVUqG2KVasfSq8Z": {
+      "name": "Margaux Mercier"
+    },
+    "jCdFUQUHxZ3g0Aq3idaDMhXnwfoc": {
+      "name": "Eva Martin"
+    },
+    "NRjI7Sc4sfHBomzPtKTjAjaFO16H": {
+      "name": "Julie Dubois"
+    },
+    "p1Jf7tSgtRa1eePdjJYM6mgv4I3E": {
+      "name": "Emma Mercier"
+    },
+    "y2aV7ygR0ASuT1llqf3JcieWVjwi": {
+      "name": "Sarah Michel"
+    },
+    "7U3MsPkYO2xaCUvet6zYYqy0pJf9": {
+      "name": "Camille Thomas"
+    },
+    "g9lV3G32cGh6dAuJa3pJEeyQVnsZ": {
+      "name": "Lina Bernard"
+    },
+    "2V2r2iY9Uot4wf3iCnEPor6SOvFb": {
+      "name": "Hugo Mercier"
+    },
+    "ot3GcKsT5BCUyDSWXbJPhakryLKL": {
+      "name": "Léa Vincent"
+    },
+    "3YnrPf6lJOdoQdQqA5zd5SriKEc8": {
+      "name": "Nathan Roux"
+    },
+    "To9bsQd2TMY2eGPYkWkSsSB1qZRA": {
+      "name": "Zoé Bonnet"
+    },
+    "rxvD6mvf155SxzOmzWOoMnQrwuxq": {
+      "name": "Arthur Lambert"
+    },
+    "IoG5opCTycClXuIF6SUvaLMIyi4X": {
+      "name": "Clara David"
+    },
+    "6R1KQ608e9zSv3VzHd9EJw9O3rur": {
+      "name": "Sarah Bonnet"
+    },
+    "zjXFyZAQiHdXrvrQlY0o8XGrOeBn": {
+      "name": "Pauline Bertrand"
+    },
+    "U6nOpEo0d6sTpaHIC8CTfHGP4iIY": {
+      "name": "Julie Simon"
+    },
+    "q8vs8ialvuJ4apG1fna88RCsXNcc": {
+      "name": "Louis Bonnet"
+    },
+    "XGrXi5pWDZRM9H820dFqNpomBDyV": {
+      "name": "Louis Thomas"
+    },
+    "ykNE1wjNlN03OVxJy5mAR2JIiQzL": {
+      "name": "Hugo Morel"
+    },
+    "3BIAWyyPlUBLQDIvahHvEecxXglG": {
+      "name": "Julie David"
+    },
+    "O8nCuy63qhTdp9BDe2ZbrGft6cE5": {
+      "name": "Léa Moreau"
+    },
+    "mJEIRnoljtUYmhSdgmbGysH2pp4x": {
+      "name": "Antoine André"
+    },
+    "3Nbc4OaV0dZauGUbUqQX9Jr7eEF1": {
+      "name": "Léa Bernard"
+    },
+    "bGvvXzIjDl9jjVqHaW3q8wb36uD9": {
+      "name": "Jules Vincent"
+    },
+    "TWGkgNJqeO2GW2jXHwRkOzb2jx0n": {
+      "name": "Paul Morel"
+    },
+    "pjBm7q1sRBLRswT6VWAL3JkqZEJv": {
+      "name": "Lina Bellurier"
+    },
+    "FvhNYadVKXTuUx8kmF4DJKwnDrFR": {
+      "name": "Julie Morel"
+    },
+    "bfmcaRNwgHWbHSrrlfhqTCOZmDAN": {
+      "name": "Jules Richard"
+    },
+    "xIwQSUHAfvbLIYitOgj1qzWEZ3vC": {
+      "name": "Théo Bellurier"
+    },
+    "d6E3UkbkZtoaSHZB9UKz8nd1s6XF": {
+      "name": "Théo Bonnet"
+    },
+    "GPblZhFZ3TvVOVxKEgoHhgM5xWWu": {
+      "name": "Margaux Fournier"
+    },
+    "0JPGJQMLmJwwpEL8xofdwkwlcr74": {
+      "name": "Zoé Fournier"
+    },
+    "onU3oUJcEecoTyRlDWgETdcCDX1S": {
+      "name": "Léa Fournier"
+    },
+    "32FnmgYdlj9yv5Cc6zkpMUmegJ9D": {
+      "name": "Julie Dubois"
+    },
+    "z51VtFgpLCPtcchhnKXX6SYaxVrm": {
+      "name": "Camille Dupont"
+    },
+    "opVEVGjrYSQu2q96m3JVFlqJ6WT9": {
+      "name": "Lina Girard"
+    },
+    "qZImt8FTjYpyV0Iqs18vr6hFpqbg": {
+      "name": "Nathan Bellurier"
+    },
+    "XTL8NV8xfMOIJES2yGgxi1v4hCqV": {
+      "name": "Pauline Mercier"
+    },
+    "nImYJKL1sxnz5KucCaXruPcnSwvy": {
+      "name": "Julie Petit"
+    },
+    "iPT9zye51MXr8kcdxSxYgha9K0Mz": {
+      "name": "Paul Thomas"
+    },
+    "3QDpe3Xj7Gt2h2HSFwKRc5gJ1bF8": {
+      "name": "Victor Petit"
+    },
+    "0c4W7BaDZgXPYFXOBU7G1tpVyJIC": {
+      "name": "Jules Martinez"
+    },
+    "1es1IwtecnA5FBQN1Jj8umhbHxSP": {
+      "name": "Jules Dubois"
+    },
+    "DPaoyndEH15fmiBogkPtJSbAnWPk": {
+      "name": "Théo Robert"
+    },
+    "qqFhXE9higygjBY3eCoYXQvBWyEW": {
+      "name": "Louis André"
+    },
+    "qoGxlvwVICWiV0pL1xrdseoLzIEt": {
+      "name": "Eva Michel"
+    },
+    "CSMCyM4CU7TgZ0ieQCwpMSW3xD3p": {
+      "name": "Inès Durand"
+    },
+    "HzXb4Zvc59YVLfsfX7zhRzFubFbm": {
+      "name": "Margaux Robert"
+    },
+    "iSUGFUqSTcmtbKscWcCu36WnbRoy": {
+      "name": "Camille Bernard"
+    }
+  },
+  "transactions": {
+    "4zypZxM4TFCiVYuuv4Ih": {
+      "date": "2025-10-30T12:33:39+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 61
+    },
+    "Fh4nFPeovq9qEroizlTn": {
+      "date": "2025-10-30T14:46:15+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/bfmcaRNwgHWbHSrrlfhqTCOZmDAN",
+      "value": 13
+    },
+    "2tkeo1NfSt9YDzVJ0tN2": {
+      "date": "2025-10-30T18:20:09+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/CSMCyM4CU7TgZ0ieQCwpMSW3xD3p",
+      "value": 28
+    },
+    "1V7re6ezCpIeJod53i5V": {
+      "date": "2025-10-31T11:18:16+01:00",
+      "idempotencyKey": "ed83a4c8-69f8-43e4-906d-3943c8b3815e",
+      "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "150000000",
+          "ataFrom": "iMWVVkEZXszspBj6KZjhgN6uqGkLFtDA23GXgwr5WTyh",
+          "ataTo": "p4vaLdokMcb2EdkNtysP5AJv2NRhbvBdfRCf8xsqLnwM",
+          "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 150
+    },
+    "FNKZGGE74ejDBxZhwFGQ": {
+      "date": "2025-11-05T17:42:16+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 94
+    },
+    "D73xL2fuZT0q62KBjZVb": {
+      "date": "2025-11-09T12:32:44+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/CSMCyM4CU7TgZ0ieQCwpMSW3xD3p",
+      "value": 26
+    },
+    "C9ufyBD35FUmT3E59a5X": {
+      "date": "2025-11-10T11:08:01+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/z51VtFgpLCPtcchhnKXX6SYaxVrm",
+      "value": 145
+    },
+    "WJXciKiTH6BZ7fxJ8d7U": {
+      "date": "2025-11-11T12:08:28+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0JPGJQMLmJwwpEL8xofdwkwlcr74",
+      "value": 9
+    },
+    "MzwluqjNeN36VT96AN7M": {
+      "date": "2025-11-15T13:38:38+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/NRjI7Sc4sfHBomzPtKTjAjaFO16H",
+      "value": 28
+    },
+    "p1BDsHacYHjQesJNsroA": {
+      "date": "2025-11-20T09:18:29+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 63
+    },
+    "bwPnFDIXfSMJYNpCP7um": {
+      "date": "2025-11-21T11:19:49+01:00",
+      "idempotencyKey": "225f52ab-5425-44b8-a098-d2e3bd3fdb62",
+      "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "150000000",
+          "ataFrom": "8R6cKvhgyxQdDn53jFrK6wFx7RJWhvQBQPEjJmki5fhB",
+          "ataTo": "JMisq3asTiuKq2FwoNNGEb4jGtkmoFfxRaMCVh15xY5D",
+          "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 150
+    },
+    "cuaK4af4YWiYG1ey3kpw": {
+      "date": "2025-11-21T12:06:46+01:00",
+      "idempotencyKey": "12de9e5a-7387-428a-a9a3-db6d39bfca38",
+      "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "500000000",
+          "ataFrom": "8R6cKvhgyxQdDn53jFrK6wFx7RJWhvQBQPEjJmki5fhB",
+          "ataTo": "tw3K2MH75NByRBo5cz6NfgzXn2UiBfyUB47NEDTmcoob",
+          "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/rxvD6mvf155SxzOmzWOoMnQrwuxq",
+      "value": 500
+    },
+    "74YTOPvScoIIh1KBCqW3": {
+      "date": "2025-11-22T11:14:20+01:00",
+      "idempotencyKey": "f99863f2-7799-4ddb-b9e5-46e7dd3ee854",
+      "mint": "JWGx5Vtxwc74ibv16qwGBTYXExSz4BR1RHssWKUmoscj",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "100000000",
+          "ataFrom": "nYADKE4epb4pM44eXZwaB4Z6wC5f5kxGS8ydGef3g6Tj",
+          "ataTo": "xbJcV9mbCefWhphydUahhbLPXbFt6VLQTHAL11auqw9P",
+          "mint": "JWGx5Vtxwc74ibv16qwGBTYXExSz4BR1RHssWKUmoscj",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 100
+    },
+    "qYRJsV5ZkAgt8xfebZ2u": {
+      "date": "2025-11-23T15:16:49+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 114
+    },
+    "cfOWj8YbLrlqYFxnSzPt": {
+      "date": "2025-11-24T15:39:38+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/y2aV7ygR0ASuT1llqf3JcieWVjwi",
+      "value": 29
+    },
+    "DvEj8mYFZQLP9x3ZFB2N": {
+      "date": "2025-11-24T17:43:06+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qZImt8FTjYpyV0Iqs18vr6hFpqbg",
+      "value": 80
+    },
+    "dxI3tZLy3XodtoA3oEY5": {
+      "date": "2025-11-26T17:44:46+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/GPblZhFZ3TvVOVxKEgoHhgM5xWWu",
+      "value": 148
+    },
+    "6anrc3NF5GIwHluYW9bU": {
+      "date": "2025-11-29T17:06:20+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 42
+    },
+    "eQTkWxtZvI23qHvOcys8": {
+      "date": "2026-12-02T10:30:49+01:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 9
+    },
+    "LjZgVqKimc7W5UjU2Xaw": {
+      "date": "2025-12-02T17:34:24+01:00",
+      "idempotencyKey": "52cdadef-b9d2-46f4-937e-e4716e3b0507",
+      "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "500000000",
+          "ataFrom": "8R6cKvhgyxQdDn53jFrK6wFx7RJWhvQBQPEjJmki5fhB",
+          "ataTo": "fGdbERrcpHQVVS1o3Kf2a9yL1LFEwM2rumuJcZcddA73",
+          "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/3Nbc4OaV0dZauGUbUqQX9Jr7eEF1",
+      "value": 500
+    },
+    "qhRnmsIa15GgunHSHyGf": {
+      "date": "2025-12-04T14:19:10+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 50
+    },
+    "NNihwQjenuJssqBYl5qh": {
+      "date": "2025-12-07T14:01:21+01:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/bGvvXzIjDl9jjVqHaW3q8wb36uD9",
+      "value": 17
+    },
+    "ZyVzjnsrtDKY9oAzF0Je": {
+      "date": "2025-12-09T08:41:13+01:00",
+      "idempotencyKey": "4359ff43-1067-43b6-9690-636b6f74e55d",
+      "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "200000000",
+          "ataFrom": "aiJgtbrXWUuoeJMwGv6JyVGqWdgjRN2YwMCYEPtHNJyf",
+          "ataTo": "FQ6f3oRSgiaKnf4ruChYV1DwjtaKD3sfZamFgBk3QGi1",
+          "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 200
+    },
+    "ayJBSQPnc6PXlrpdFAeI": {
+      "date": "2025-12-09T16:12:55+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/opVEVGjrYSQu2q96m3JVFlqJ6WT9",
+      "value": 61
+    },
+    "NtYtbvmQEGjDDV7Pe6Wm": {
+      "date": "2025-12-09T17:27:49+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/opVEVGjrYSQu2q96m3JVFlqJ6WT9",
+      "value": 26
+    },
+    "Spw9pJHTfzbvz6T5rmIW": {
+      "date": "2025-12-11T13:59:06+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qZImt8FTjYpyV0Iqs18vr6hFpqbg",
+      "value": 145
+    },
+    "EcL5tcFzr92UqWtEjiS5": {
+      "date": "2025-12-12T12:41:23+01:00",
+      "idempotencyKey": "b5a5f8e6-b639-4f04-a852-4385d9f2dd0d",
+      "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "100000000",
+          "ataFrom": "aiJgtbrXWUuoeJMwGv6JyVGqWdgjRN2YwMCYEPtHNJyf",
+          "ataTo": "mhCsQZF8Ds9GsY2QcdQWtc9gy65LSnoXaTrTud59Mi5V",
+          "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 100
+    },
+    "ILMKmfGya8fTPNjDBW4Q": {
+      "date": "2025-12-14T12:45:24+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XTL8NV8xfMOIJES2yGgxi1v4hCqV",
+      "value": 70
+    },
+    "b1le7gx66LslLu0IGYqm": {
+      "date": "2025-12-15T14:33:47+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/U6nOpEo0d6sTpaHIC8CTfHGP4iIY",
+      "value": 66
+    },
+    "qK8hzn4b4tEHJ47IyMMi": {
+      "date": "2025-12-16T16:56:07+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0c4W7BaDZgXPYFXOBU7G1tpVyJIC",
+      "value": 108
+    },
+    "FPjmmumSx8sB22q4TNhm": {
+      "date": "2025-12-18T15:00:39+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 21
+    },
+    "jThVwoKBB4yilQP1xTub": {
+      "date": "2025-12-19T08:51:33+01:00",
+      "idempotencyKey": "d7720330-0f58-4a93-bb63-721d1c45eba3",
+      "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "200000000",
+          "ataFrom": "8R6cKvhgyxQdDn53jFrK6wFx7RJWhvQBQPEjJmki5fhB",
+          "ataTo": "QHhZP84qi8VLdp1WNGtpednzhjbwfFPLKjsundk9nRap",
+          "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 200
+    },
+    "igVptSe5S8wkqJzku67c": {
+      "date": "2025-12-20T12:10:39+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0JPGJQMLmJwwpEL8xofdwkwlcr74",
+      "value": 15
+    },
+    "zCAQgnYTZqXI95jClLQK": {
+      "date": "2025-12-21T19:10:36+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/opVEVGjrYSQu2q96m3JVFlqJ6WT9",
+      "value": 21
+    },
+    "WI41xjolLx9Ibg63D1Hh": {
+      "date": "2025-12-22T14:23:23+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 9
+    },
+    "RxZWqZZlMhAvtE6FjSu1": {
+      "rewardId": "s4RjAh8MFPuafjwPsept",
+      "rewardRequestId": "W90ROm9Md7ZkAQLagGjE",
+      "rewardRequestedAt": "2025-12-23T16:16:16+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Bistrot Chez Marcel",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Hugo Morel",
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 100
+    },
+    "AY9s0xeHki7WVrTZDo9p": {
+      "date": "2025-12-25T10:49:03+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 26
+    },
+    "35gCzEVbHnOHjOfQVyWx": {
+      "date": "2025-12-25T11:44:47+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XTL8NV8xfMOIJES2yGgxi1v4hCqV",
+      "value": 30
+    },
+    "As7f8weTAxbzSmOyAjXM": {
+      "date": "2025-12-27T17:21:26+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 72
+    },
+    "TPGDZkj1fJDXAbFS0qom": {
+      "date": "2025-12-27T18:05:52+01:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/rxvD6mvf155SxzOmzWOoMnQrwuxq",
+      "value": 19
+    },
+    "J8NIFLlj1y7NPgFbudTK": {
+      "date": "2025-12-29T19:38:20+01:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 61
+    },
+    "9VF1dwxSpMLjC9YqMTsY": {
+      "date": "2025-12-31T14:09:34+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 28
+    },
+    "HGqArjx3IVXvzXvxlhmX": {
+      "date": "2026-01-01T08:42:47+01:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/iSUGFUqSTcmtbKscWcCu36WnbRoy",
+      "value": 30
+    },
+    "ehWxlOKGPqPRi0y6vDw8": {
+      "date": "2026-01-01T12:14:01+01:00",
+      "idempotencyKey": "cc21cbdb-fb8f-48c4-98b4-8ead93608edf",
+      "mint": "JNMzb69AFRmAnE5TTNbWT4EvTRzrem2wyqdRX1PLqRwz",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "50000000",
+          "ataFrom": "vTbppbtfzFYFJUY2RNjktSoBvW9gb2Sedj26iU9xWC4H",
+          "ataTo": "RPvwCCGeMtpmPe2nmPddAdDvtyYbLCY364FfF2aX1NgD",
+          "mint": "JNMzb69AFRmAnE5TTNbWT4EvTRzrem2wyqdRX1PLqRwz",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/To9bsQd2TMY2eGPYkWkSsSB1qZRA",
+      "value": 50
+    },
+    "aFf4PXc18TNhTLHXyCxM": {
+      "date": "2026-01-01T16:45:18+01:00",
+      "idempotencyKey": "cc8ceba9-0662-400c-8188-de48719b2dd6",
+      "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "20000000",
+          "ataFrom": "G8cqTffsgFraRVVLxeULdg4gp7qEhEHj6BGCc5B1TVmf",
+          "ataTo": "XzZADNXoxaLrMArx7uak9Eo3WRnxa81L3kwfx6NWy37a",
+          "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 20
+    },
+    "KFSFYHREVBlPefrwGADR": {
+      "date": "2026-01-02T17:16:57+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qqFhXE9higygjBY3eCoYXQvBWyEW",
+      "value": 20
+    },
+    "CGNhyAYmh9wR7fewVmbV": {
+      "date": "2026-01-02T19:28:36+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qqFhXE9higygjBY3eCoYXQvBWyEW",
+      "value": 62
+    },
+    "IQX4lPOQzTFkZk6NuEuU": {
+      "date": "2026-01-04T15:15:36+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3Nbc4OaV0dZauGUbUqQX9Jr7eEF1",
+      "value": 81
+    },
+    "XxfaV66KGNJgO1My5jns": {
+      "date": "2026-01-06T16:48:06+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/onU3oUJcEecoTyRlDWgETdcCDX1S",
+      "value": 43
+    },
+    "bpr8pD28Ub2aRHrhdfXh": {
+      "date": "2026-01-06T17:43:43+01:00",
+      "idempotencyKey": "0c05e009-397b-4dd7-b8a1-e477e240e060",
+      "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "20000000",
+          "ataFrom": "8R6cKvhgyxQdDn53jFrK6wFx7RJWhvQBQPEjJmki5fhB",
+          "ataTo": "JTbVM1SDN6ydt2pFmU5GDBNL5hh72XUt2ethNvHG7XGN",
+          "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/3QDpe3Xj7Gt2h2HSFwKRc5gJ1bF8",
+      "value": 20
+    },
+    "o1s4A8VAwqY2vuTGNhPa": {
+      "date": "2026-01-06T18:48:50+01:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3YnrPf6lJOdoQdQqA5zd5SriKEc8",
+      "value": 19
+    },
+    "boP6CwnlM2iSyJUPDoyR": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "2g9l4fNuFyeyqnEKgYw4",
+      "rewardRequestedAt": "2026-01-08T12:14:56+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Jules Martinez",
+      "userRef": "users/0c4W7BaDZgXPYFXOBU7G1tpVyJIC",
+      "value": 100
+    },
+    "IoTPQqJtbyYEcmelZig7": {
+      "date": "2026-01-08T20:11:43+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/g9lV3G32cGh6dAuJa3pJEeyQVnsZ",
+      "value": 54
+    },
+    "Z81u1IPHkvg7Hhq1l8x7": {
+      "date": "2026-01-09T13:52:18+01:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/z51VtFgpLCPtcchhnKXX6SYaxVrm",
+      "value": 20
+    },
+    "nSpKAD76eRmQ1rYW1oNl": {
+      "date": "2026-01-09T20:23:34+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/iPT9zye51MXr8kcdxSxYgha9K0Mz",
+      "value": 80
+    },
+    "stfUeWj77yuRSHkriY5Z": {
+      "date": "2026-01-10T14:39:58+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 164
+    },
+    "hlM0xXdGJtb1aFFDb4Ie": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "cEXrhZljhxZ3Qlfobcs7",
+      "rewardRequestedAt": "2026-01-10T15:50:39+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Julie Petit",
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 100
+    },
+    "nmetqXtcHGwqOAVW1o9z": {
+      "date": "2026-01-11T16:21:23+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/zjXFyZAQiHdXrvrQlY0o8XGrOeBn",
+      "value": 52
+    },
+    "SpDy5y9PfYHPfomEh4AX": {
+      "date": "2026-01-13T10:37:14+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 15
+    },
+    "4dIFUthbJQHUCIf31RvX": {
+      "date": "2026-01-14T18:46:43+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/opVEVGjrYSQu2q96m3JVFlqJ6WT9",
+      "value": 37
+    },
+    "2s3gmqGtD78czd91wHGy": {
+      "date": "2026-01-15T18:21:58+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XTL8NV8xfMOIJES2yGgxi1v4hCqV",
+      "value": 49
+    },
+    "UlBkyC7IJ8Vkozm6mk3Z": {
+      "date": "2026-01-17T13:48:25+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 17
+    },
+    "0DgyKETtgZIx2h4kBLM4": {
+      "date": "2026-01-18T12:47:28+01:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/IoG5opCTycClXuIF6SUvaLMIyi4X",
+      "value": 10
+    },
+    "OvqMwNEL79c3nfsU3d4P": {
+      "date": "2026-01-18T13:00:59+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/TWGkgNJqeO2GW2jXHwRkOzb2jx0n",
+      "value": 37
+    },
+    "1hMWtaSKCjf6Ns7eVPAA": {
+      "date": "2026-01-18T18:19:08+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 36
+    },
+    "mv0YuUZn8vkmihp4tyCh": {
+      "date": "2026-01-19T09:05:44+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/TWGkgNJqeO2GW2jXHwRkOzb2jx0n",
+      "value": 16
+    },
+    "LmPTSkc9oMR3yeF8XZYK": {
+      "date": "2026-01-20T16:57:07+01:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 45
+    },
+    "8Hzg9Q4i0ykQsc9YkexP": {
+      "date": "2026-01-20T18:18:38+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 68
+    },
+    "SbwRs8nikyNyrFn4Vv7D": {
+      "date": "2026-01-22T20:01:30+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/GPblZhFZ3TvVOVxKEgoHhgM5xWWu",
+      "value": 125
+    },
+    "JtRFC6O52has5XdvFlGg": {
+      "date": "2026-01-25T08:26:01+01:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3YnrPf6lJOdoQdQqA5zd5SriKEc8",
+      "value": 8
+    },
+    "dLUtXhset9feRlZo6ylp": {
+      "date": "2026-01-25T11:11:53+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0c4W7BaDZgXPYFXOBU7G1tpVyJIC",
+      "value": 64
+    },
+    "FPmHxzUV1lvYzvvP7bNJ": {
+      "date": "2026-01-25T18:29:31+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/z51VtFgpLCPtcchhnKXX6SYaxVrm",
+      "value": 16
+    },
+    "DAvQMn3x33c1O6ottpXw": {
+      "date": "2026-01-27T18:44:50+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/q8vs8ialvuJ4apG1fna88RCsXNcc",
+      "value": 135
+    },
+    "qfJ8FxgEuuG5QpOdSQdD": {
+      "date": "2026-01-28T15:03:38+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 37
+    },
+    "RcaQ3lDfiXs8HUiberP9": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "4y7JXetX0TBp95mC1vqz",
+      "rewardRequestedAt": "2026-01-29T17:42:35+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Camille Dupont",
+      "userRef": "users/z51VtFgpLCPtcchhnKXX6SYaxVrm",
+      "value": 100
+    },
+    "5CIrjHTBZn1OcWFUDmpM": {
+      "date": "2026-01-30T11:35:45+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0JPGJQMLmJwwpEL8xofdwkwlcr74",
+      "value": 23
+    },
+    "mPERHiHrjaEVoFX6VxRJ": {
+      "date": "2026-01-30T16:10:25+01:00",
+      "idempotencyKey": "608d4b54-1913-4b90-8286-675d460db751",
+      "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "50000000",
+          "ataFrom": "iMWVVkEZXszspBj6KZjhgN6uqGkLFtDA23GXgwr5WTyh",
+          "ataTo": "FR7s8CaoyLeutY7aPmdxKcJf7z4BMqRCPtpksbcfywSX",
+          "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 50
+    },
+    "Mc3PZNTb4YkK71XQjFIw": {
+      "date": "2026-01-31T10:53:43+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0c4W7BaDZgXPYFXOBU7G1tpVyJIC",
+      "value": 70
+    },
+    "WOlCdgnVbcdbaXzfURYB": {
+      "date": "2026-01-31T11:54:35+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0c4W7BaDZgXPYFXOBU7G1tpVyJIC",
+      "value": 82
+    },
+    "9MScLrEL9LvgHYCbRjQI": {
+      "date": "2026-02-02T17:18:43+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/q8vs8ialvuJ4apG1fna88RCsXNcc",
+      "value": 80
+    },
+    "6EH0I7BeWTsXI0c4mhwV": {
+      "date": "2026-02-03T16:23:06+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/onU3oUJcEecoTyRlDWgETdcCDX1S",
+      "value": 21
+    },
+    "hyP8ExmncwGoclHFD6CY": {
+      "date": "2026-02-04T18:01:44+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3QDpe3Xj7Gt2h2HSFwKRc5gJ1bF8",
+      "value": 65
+    },
+    "dD6XtMRX0dgZo7HrBPXf": {
+      "date": "2026-02-05T11:38:43+01:00",
+      "idempotencyKey": "ded7d3ef-f5e4-49c1-ad76-1ffa7233d5af",
+      "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "200000000",
+          "ataFrom": "G8cqTffsgFraRVVLxeULdg4gp7qEhEHj6BGCc5B1TVmf",
+          "ataTo": "XecPPBvzHpvm6K2R4BwdrEwFiFkEJiTZ2xrrk1X9iCft",
+          "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/IoG5opCTycClXuIF6SUvaLMIyi4X",
+      "value": 200
+    },
+    "ID6zcDTnobEGrDjDS2YZ": {
+      "date": "2026-02-05T14:10:35+01:00",
+      "idempotencyKey": "3bad3a0d-693e-4fcf-8080-aba49e07809d",
+      "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "20000000",
+          "ataFrom": "fMY28QyvtLG4Gyd66oYu5qbr99jXcBHaxfUEbqomDnLS",
+          "ataTo": "xfsjg1WRWsUygg7Niks2WaNeD771fn5esvDzd9hZHPTX",
+          "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/3QDpe3Xj7Gt2h2HSFwKRc5gJ1bF8",
+      "value": 20
+    },
+    "5l3BeHQEYoyOrsOzUa9W": {
+      "date": "2026-02-05T16:48:13+01:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 20
+    },
+    "7ioufFysV3O7kx7mEpVY": {
+      "date": "2026-02-06T17:42:30+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qoGxlvwVICWiV0pL1xrdseoLzIEt",
+      "value": 176
+    },
+    "EiYMeGVk9co5TFKGrjLC": {
+      "date": "2026-02-07T13:25:25+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 54
+    },
+    "U7tOW88h5S2FQMo9jRIo": {
+      "date": "2026-02-08T19:31:12+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 14
+    },
+    "PKtvpY1YOQFboPhwz6nz": {
+      "date": "2026-02-09T16:09:55+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 103
+    },
+    "0HOI2sJsOTINIFbswyHE": {
+      "date": "2026-02-11T16:04:32+01:00",
+      "idempotencyKey": "6e663c0a-c1e0-44a1-bbf8-20f6c6523c3d",
+      "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "20000000",
+          "ataFrom": "iMWVVkEZXszspBj6KZjhgN6uqGkLFtDA23GXgwr5WTyh",
+          "ataTo": "3D73sjZe4X8H35Lj1q7s8fEezDCjP26AwpJePPBwZrog",
+          "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/onU3oUJcEecoTyRlDWgETdcCDX1S",
+      "value": 20
+    },
+    "UudR31m63jKEhJcS0QiX": {
+      "date": "2026-02-12T16:12:36+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/O8nCuy63qhTdp9BDe2ZbrGft6cE5",
+      "value": 73
+    },
+    "dt7JCJ7UmDx7on1qTfyk": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "EytUhO9LhEygKaiiZFWO",
+      "rewardRequestedAt": "2026-02-12T17:02:22+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Louis Bonnet",
+      "userRef": "users/q8vs8ialvuJ4apG1fna88RCsXNcc",
+      "value": 100
+    },
+    "rgtJqIJYkvRD6uoXtxPr": {
+      "date": "2026-02-13T18:08:38+01:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 53
+    },
+    "zJSCS9tFW7cpQveNM0iR": {
+      "date": "2026-02-13T19:19:49+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 179
+    },
+    "YF4GIovmHCl964p0MMtc": {
+      "date": "2026-02-15T12:17:22+01:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/iSUGFUqSTcmtbKscWcCu36WnbRoy",
+      "value": 21
+    },
+    "lf8VWIqpPGSnE5MUfcVn": {
+      "date": "2026-02-15T17:57:46+01:00",
+      "idempotencyKey": "27035b27-958c-4936-b186-78ce4e40bfba",
+      "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "500000000",
+          "ataFrom": "iMWVVkEZXszspBj6KZjhgN6uqGkLFtDA23GXgwr5WTyh",
+          "ataTo": "ddQtMUB1MGsFnpiUJvQ9koNyXWVPrLYc7Cif6vJwu9zb",
+          "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 500
+    },
+    "a0KJgIftdI9tg3hHsNde": {
+      "date": "2026-02-15T17:58:22+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 29
+    },
+    "xRMBFi2crq9FgZMfUmmg": {
+      "date": "2026-02-16T17:14:30+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0JPGJQMLmJwwpEL8xofdwkwlcr74",
+      "value": 6
+    },
+    "wZZEhuSSs7Ms2jZGIUwy": {
+      "date": "2026-02-18T13:47:00+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/CSMCyM4CU7TgZ0ieQCwpMSW3xD3p",
+      "value": 26
+    },
+    "KkIcseS5JNNzvMvpAXu2": {
+      "date": "2026-02-18T15:12:54+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/CSMCyM4CU7TgZ0ieQCwpMSW3xD3p",
+      "value": 33
+    },
+    "pvizRaM2ELISHodncRsn": {
+      "rewardId": "eSCOStSs3dErO7Qyyolq",
+      "rewardRequestId": "MUBJDiBLGSRItcuAOFJA",
+      "rewardRequestedAt": "2026-02-20T12:17:38+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Yoga Studio Lotus",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Julie David",
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 100
+    },
+    "NKoSFe2HTyZef5qQFpiY": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "X4YXLcCQcdQO1RkDJwsq",
+      "rewardRequestedAt": "2026-02-20T17:39:14+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Arthur Lambert",
+      "userRef": "users/rxvD6mvf155SxzOmzWOoMnQrwuxq",
+      "value": 100
+    },
+    "yqPQjYTo9sX5zrHi3P2c": {
+      "date": "2026-02-20T18:04:40+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/z51VtFgpLCPtcchhnKXX6SYaxVrm",
+      "value": 109
+    },
+    "EG0lwAhNtM9SK5wiAuG7": {
+      "date": "2026-02-20T18:51:19+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/onU3oUJcEecoTyRlDWgETdcCDX1S",
+      "value": 23
+    },
+    "BkwTo5NUMMSRiUxcqHRJ": {
+      "date": "2026-02-22T08:43:21+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 35
+    },
+    "nVTuewMiuJCIMajtQ54w": {
+      "date": "2026-02-22T12:17:58+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/iSUGFUqSTcmtbKscWcCu36WnbRoy",
+      "value": 45
+    },
+    "u5j5PkhKrYKIRTRfJEKb": {
+      "date": "2026-02-23T13:18:26+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/7U3MsPkYO2xaCUvet6zYYqy0pJf9",
+      "value": 27
+    },
+    "WziawlOjD1Y0ha9ir37e": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "eTFZ52tCgk5hzkrnJH8w",
+      "rewardRequestedAt": "2026-02-25T10:22:20+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Arthur Lambert",
+      "userRef": "users/rxvD6mvf155SxzOmzWOoMnQrwuxq",
+      "value": 100
+    },
+    "we6PsmtNZ6PjUxSYdipW": {
+      "date": "2026-02-25T10:28:54+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/NRjI7Sc4sfHBomzPtKTjAjaFO16H",
+      "value": 14
+    },
+    "mz8Tt9tpRb5Y2WdQNdTr": {
+      "rewardId": "eSCOStSs3dErO7Qyyolq",
+      "rewardRequestId": "lGAgq911XjpmmSTrGeEV",
+      "rewardRequestedAt": "2026-02-25T12:47:30+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Yoga Studio Lotus",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Clara David",
+      "userRef": "users/IoG5opCTycClXuIF6SUvaLMIyi4X",
+      "value": 100
+    },
+    "9njgGNiWjURJ8tzSkPKE": {
+      "date": "2026-02-26T15:40:13+01:00",
+      "idempotencyKey": "8a6342ca-56b7-479e-a46a-0b429cfecbd8",
+      "mint": "HZYHzw46hUvJ31Nr9hHBpVcnUc185ymzAb3vQecAU93L",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "100000000",
+          "ataFrom": "Qzsx3zPEkGj7PrcyxTgpAGxBttCyT2CpNsTtjxptGJBs",
+          "ataTo": "V492Xzk47R46USCnfzehvmmVgPLNuDnqjtb6qqWd96ut",
+          "mint": "HZYHzw46hUvJ31Nr9hHBpVcnUc185ymzAb3vQecAU93L",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 100
+    },
+    "m6swPRZ9VSczIIams4vg": {
+      "date": "2026-02-27T17:02:59+01:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/U6nOpEo0d6sTpaHIC8CTfHGP4iIY",
+      "value": 34
+    },
+    "pEW5FS1ggipFyR7OGHEX": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "iMVMrVQTv0xr2RMtmI2w",
+      "rewardRequestedAt": "2026-02-28T11:29:15+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Jules Martinez",
+      "userRef": "users/0c4W7BaDZgXPYFXOBU7G1tpVyJIC",
+      "value": 100
+    },
+    "dTrptxdeO8OJ35nQ6XZL": {
+      "date": "2026-03-01T17:39:01+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 104
+    },
+    "1kaXirLwe9xEBlEAQNC7": {
+      "date": "2026-03-02T10:55:27+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 6
+    },
+    "4oEuE5B2goB0llZxlN6C": {
+      "rewardId": "mU8w5cn0u5gb16jc5Kv3",
+      "rewardRequestId": "Qi5iepxJXZO5xlu2SIdg",
+      "rewardRequestedAt": "2026-03-02T13:41:54+01:00",
+      "rewardTitle": "Cadeau Premium",
+      "rewardValueYum": 500.0,
+      "sellerName": "Librairie La Plume",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Louis Thomas",
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 500
+    },
+    "34UdfBEeHWed2KSxWmkI": {
+      "rewardId": "eSCOStSs3dErO7Qyyolq",
+      "rewardRequestId": "Z0tyGUjpEyTidZlaPnPj",
+      "rewardRequestedAt": "2026-03-05T10:36:31+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Yoga Studio Lotus",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Julie Morel",
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 100
+    },
+    "yEXQ8PuofmnMdGITA8ZV": {
+      "date": "2026-03-05T10:38:50+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/7U3MsPkYO2xaCUvet6zYYqy0pJf9",
+      "value": 49
+    },
+    "aTyzfXdsyCVF1w8JDRxZ": {
+      "date": "2026-03-06T16:31:49+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 29
+    },
+    "5ssk06GmpTCuzkYFxD6x": {
+      "date": "2026-03-07T14:42:27+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3Nbc4OaV0dZauGUbUqQX9Jr7eEF1",
+      "value": 102
+    },
+    "L6z23UDBJlt6JxH2h3X9": {
+      "date": "2026-03-07T15:31:22+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/To9bsQd2TMY2eGPYkWkSsSB1qZRA",
+      "value": 34
+    },
+    "gpKl8lJKqnu5mV17kC03": {
+      "date": "2026-03-08T19:02:38+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 11
+    },
+    "Z76QTF70wPTN34K6coU4": {
+      "date": "2026-03-09T11:09:47+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/z51VtFgpLCPtcchhnKXX6SYaxVrm",
+      "value": 163
+    },
+    "pxkQpNxkanoBf4oiSp9T": {
+      "rewardId": "s4RjAh8MFPuafjwPsept",
+      "rewardRequestId": "PzzrZTdEsDKcaedNVmJU",
+      "rewardRequestedAt": "2026-03-10T12:17:15+01:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Bistrot Chez Marcel",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Alexis Bellurier",
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 100
+    },
+    "otgxabsZFoiinJRFTFg6": {
+      "date": "2026-03-10T12:24:49+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 86
+    },
+    "kDbq9IPSQ2U7zZs1vUUc": {
+      "date": "2026-03-11T20:49:49+01:00",
+      "idempotencyKey": "33e4f986-f18c-4cdc-931e-b7233bcdf203",
+      "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "100000000",
+          "ataFrom": "iMWVVkEZXszspBj6KZjhgN6uqGkLFtDA23GXgwr5WTyh",
+          "ataTo": "9rre7A7BVWMT8bPrEVLWHw86BtkLunmf3EvwMA6nGPSZ",
+          "mint": "U5jNgMjw8ozLZLjTMSmKc9DTjRkpzCgdLScv1LKEUsef",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/3YnrPf6lJOdoQdQqA5zd5SriKEc8",
+      "value": 100
+    },
+    "t2bXYXASWWTc3jFNu4cv": {
+      "date": "2026-03-12T12:54:03+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0JPGJQMLmJwwpEL8xofdwkwlcr74",
+      "value": 73
+    },
+    "4fdGzuew1U6NXUaCk3Ov": {
+      "date": "2026-03-12T15:53:12+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/NRjI7Sc4sfHBomzPtKTjAjaFO16H",
+      "value": 38
+    },
+    "U0P8XqZYnDW3VzGAd3sZ": {
+      "date": "2026-03-13T16:12:31+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qqFhXE9higygjBY3eCoYXQvBWyEW",
+      "value": 107
+    },
+    "iZhIuO1AwBTdruibiY0O": {
+      "date": "2026-03-13T18:28:55+01:00",
+      "idempotencyKey": "4690fb15-27b6-48dc-989d-ecb075eb89c2",
+      "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "50000000",
+          "ataFrom": "aiJgtbrXWUuoeJMwGv6JyVGqWdgjRN2YwMCYEPtHNJyf",
+          "ataTo": "Dyoq83tjTgryy2GE57f3Vfknx4Gp3SVFbEqxr49ZKFuo",
+          "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/jCdFUQUHxZ3g0Aq3idaDMhXnwfoc",
+      "value": 50
+    },
+    "VXSN8wnhej0wpAHqWcP5": {
+      "date": "2026-03-15T09:03:12+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/q8vs8ialvuJ4apG1fna88RCsXNcc",
+      "value": 142
+    },
+    "4ocvMICMBulPfYEyipTf": {
+      "date": "2026-03-16T13:03:16+01:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 83
+    },
+    "Qn1w7QhUb5KUvfw8Jj27": {
+      "date": "2026-03-16T14:13:38+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/opVEVGjrYSQu2q96m3JVFlqJ6WT9",
+      "value": 52
+    },
+    "Aedg5ekuVaW9zSSKCs7m": {
+      "date": "2026-03-17T11:27:38+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/bfmcaRNwgHWbHSrrlfhqTCOZmDAN",
+      "value": 57
+    },
+    "br1K7DGWeL8DHgpVlbJo": {
+      "date": "2026-03-18T13:49:23+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/CSMCyM4CU7TgZ0ieQCwpMSW3xD3p",
+      "value": 28
+    },
+    "4C4PhiZvCjYhwo9DMScZ": {
+      "date": "2026-03-18T14:10:12+01:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/TWGkgNJqeO2GW2jXHwRkOzb2jx0n",
+      "value": 29
+    },
+    "LME69YSNOSqhEdDXhAKU": {
+      "date": "2026-03-21T11:47:13+01:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 18
+    },
+    "YtyoJvYUXGFA8TcXwRGI": {
+      "date": "2026-03-21T17:01:40+01:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/y2aV7ygR0ASuT1llqf3JcieWVjwi",
+      "value": 36
+    },
+    "1bufRwtxllRwyzp8ZWeq": {
+      "date": "2026-03-22T15:06:47+01:00",
+      "idempotencyKey": "7c0a5867-fcce-4213-a789-9d92f33c4c36",
+      "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "200000000",
+          "ataFrom": "fMY28QyvtLG4Gyd66oYu5qbr99jXcBHaxfUEbqomDnLS",
+          "ataTo": "ZJArW78HYYFh927p4v5Yk2CRfkMALgg7q5jqarYsWDKj",
+          "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/32FnmgYdlj9yv5Cc6zkpMUmegJ9D",
+      "value": 200
+    },
+    "X68Hm2aHHXkSChJHXTXT": {
+      "date": "2026-03-23T16:35:55+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 97
+    },
+    "CR3F0x8feva71Vtb460G": {
+      "date": "2026-03-24T10:12:01+01:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/z51VtFgpLCPtcchhnKXX6SYaxVrm",
+      "value": 9
+    },
+    "vikETFZsH1IujR4bNng9": {
+      "date": "2026-03-25T10:40:32+01:00",
+      "idempotencyKey": "57b6f1aa-f206-4a1c-ae9e-2bbfe2495790",
+      "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "100000000",
+          "ataFrom": "G8cqTffsgFraRVVLxeULdg4gp7qEhEHj6BGCc5B1TVmf",
+          "ataTo": "hHqnVJGjMNEWfN2m9i1fX1z1kCTczmnYqSb6syii5b2z",
+          "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/iPT9zye51MXr8kcdxSxYgha9K0Mz",
+      "value": 100
+    },
+    "HYXdnCXXLpjtEjtxNIVP": {
+      "date": "2026-03-25T11:22:18+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/GPblZhFZ3TvVOVxKEgoHhgM5xWWu",
+      "value": 129
+    },
+    "1QPSFZrv0VEj7LeUWN5k": {
+      "date": "2026-03-27T17:30:11+01:00",
+      "idempotencyKey": "aee01ec9-bf04-48a9-b276-55132ecaf629",
+      "mint": "HZYHzw46hUvJ31Nr9hHBpVcnUc185ymzAb3vQecAU93L",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "100000000",
+          "ataFrom": "Qzsx3zPEkGj7PrcyxTgpAGxBttCyT2CpNsTtjxptGJBs",
+          "ataTo": "DYpDGpGxHEFDvGvgPAr786kjYg1qwb3wXQgMYzyzdxJY",
+          "mint": "HZYHzw46hUvJ31Nr9hHBpVcnUc185ymzAb3vQecAU93L",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 100
+    },
+    "oq7n6eqfBAijaABhuRiS": {
+      "date": "2026-03-27T18:14:04+01:00",
+      "idempotencyKey": "ac8d6c7d-b2a6-4468-902b-124380913ac1",
+      "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "20000000",
+          "ataFrom": "aiJgtbrXWUuoeJMwGv6JyVGqWdgjRN2YwMCYEPtHNJyf",
+          "ataTo": "UtC77aAGDgaHuPJsS6QSWdGmFLkuw6iwiq36SRRcX4h1",
+          "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/p1Jf7tSgtRa1eePdjJYM6mgv4I3E",
+      "value": 20
+    },
+    "ba73H3xOvp2m7AoxoYDT": {
+      "date": "2026-03-28T10:40:36+01:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3Nbc4OaV0dZauGUbUqQX9Jr7eEF1",
+      "value": 25
+    },
+    "v8wl39sNwvwOUW5RgrbR": {
+      "date": "2026-03-31T13:51:51+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/GPblZhFZ3TvVOVxKEgoHhgM5xWWu",
+      "value": 66
+    },
+    "Zlow1prpETsbu92PDPF7": {
+      "date": "2026-04-02T10:06:00+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 18
+    },
+    "nvlPPDq5hOoODGaVteGr": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "A9j7Kap744eepMw9SUSp",
+      "rewardRequestedAt": "2026-04-06T13:26:44+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Margaux Mercier",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 100
+    },
+    "3WZIwXgjGUPdHRcPJGDS": {
+      "date": "2026-04-07T10:08:33+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 34
+    },
+    "KNzMICbFrbM0oJ1mQU6u": {
+      "date": "2026-04-08T12:15:44+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/rxvD6mvf155SxzOmzWOoMnQrwuxq",
+      "value": 6
+    },
+    "BCVDVyuCZHNzpqhd8r33": {
+      "date": "2026-04-08T18:09:41+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 83
+    },
+    "HIiaevEY953NI3NTb0tq": {
+      "date": "2026-04-09T15:23:08+02:00",
+      "idempotencyKey": "f06c69d9-9339-404b-9a8c-b3d728a5e34d",
+      "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "150000000",
+          "ataFrom": "8R6cKvhgyxQdDn53jFrK6wFx7RJWhvQBQPEjJmki5fhB",
+          "ataTo": "LeDZnkWJD1AV5uSftGaNdyYWWd3p6KiyWPmvnsLSgutw",
+          "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 150
+    },
+    "kQDoelKkDqSzvnBSfFIg": {
+      "date": "2026-04-11T13:52:28+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/bfmcaRNwgHWbHSrrlfhqTCOZmDAN",
+      "value": 14
+    },
+    "UHPTHLXsJgYamIkYbLfo": {
+      "date": "2026-04-12T12:55:31+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/2V2r2iY9Uot4wf3iCnEPor6SOvFb",
+      "value": 42
+    },
+    "Q0LB8Z2cjvjPGdGzyIHA": {
+      "date": "2026-04-12T13:18:36+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3YnrPf6lJOdoQdQqA5zd5SriKEc8",
+      "value": 5
+    },
+    "LcWzdgSR8bh8t470OTo2": {
+      "date": "2026-04-12T19:43:27+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 15
+    },
+    "bSn6Dsh5Jd1pcFugHLxl": {
+      "date": "2026-04-16T16:11:54+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/TWGkgNJqeO2GW2jXHwRkOzb2jx0n",
+      "value": 54
+    },
+    "FpkOivu27C66La41L76C": {
+      "date": "2026-04-17T18:46:03+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 167
+    },
+    "L5nubdY6qLskGZs8CP43": {
+      "date": "2026-04-18T14:50:35+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 20
+    },
+    "cotH6bEeah78gyBKmRs9": {
+      "date": "2026-04-20T14:41:03+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/iSUGFUqSTcmtbKscWcCu36WnbRoy",
+      "value": 23
+    },
+    "nRR2QAvHmL6lvJqcXzLQ": {
+      "date": "2026-04-21T13:37:30+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/bfmcaRNwgHWbHSrrlfhqTCOZmDAN",
+      "value": 60
+    },
+    "L7v937S4CATkmG7VSdpi": {
+      "date": "2026-04-22T19:17:35+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 127
+    },
+    "2SXzrUbvHG2w4CA2IqpK": {
+      "date": "2026-04-24T17:10:58+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 67
+    },
+    "QiVz3iiB8wCb46HYcU2Y": {
+      "date": "2026-04-25T10:28:33+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/32FnmgYdlj9yv5Cc6zkpMUmegJ9D",
+      "value": 18
+    },
+    "3RQpt85pTMJhwP5Dz2zz": {
+      "date": "2026-04-25T16:06:55+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/IoG5opCTycClXuIF6SUvaLMIyi4X",
+      "value": 136
+    },
+    "O7ECvJfpBe66nCPspIAL": {
+      "date": "2026-04-25T19:39:25+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 95
+    },
+    "iSq6Esuu5N6fawjHXEwG": {
+      "date": "2026-04-28T16:22:21+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 124
+    },
+    "gAqP29znrKwgIcKLk8kq": {
+      "date": "2026-05-02T11:14:39+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 19
+    },
+    "935K0U7kuUMwKfgdf4Tf": {
+      "date": "2026-05-04T19:07:16+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 11
+    },
+    "mDTqvqvLHAtIsAKf8Whh": {
+      "date": "2026-05-05T14:00:44+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 30
+    },
+    "YEVN0slbybkyVisPLqqE": {
+      "date": "2026-05-05T16:31:51+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 57
+    },
+    "gMfc4YeRkmbFwbzXnLbo": {
+      "date": "2026-05-07T15:26:58+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qZImt8FTjYpyV0Iqs18vr6hFpqbg",
+      "value": 114
+    },
+    "Lzh3CVF9Jm70J1fwaxYP": {
+      "date": "2026-05-07T18:48:49+02:00",
+      "idempotencyKey": "2ad3136f-a338-47fa-b9db-138870aff6eb",
+      "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "500000000",
+          "ataFrom": "fMY28QyvtLG4Gyd66oYu5qbr99jXcBHaxfUEbqomDnLS",
+          "ataTo": "EdovP4iHqu84BWSXLXpqbFRknRXHAaxU1KtVRkMak37b",
+          "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/bfmcaRNwgHWbHSrrlfhqTCOZmDAN",
+      "value": 500
+    },
+    "SILU1cnD3W8AfIM0Y9jg": {
+      "date": "2026-05-08T16:38:24+02:00",
+      "idempotencyKey": "7de1bf5d-af48-47f0-a8bd-075b7eb6581e",
+      "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "500000000",
+          "ataFrom": "8R6cKvhgyxQdDn53jFrK6wFx7RJWhvQBQPEjJmki5fhB",
+          "ataTo": "TnvVYB6d2sqFK3JFbKBrWdprrYcZ8d8JrbuQbuq3qoVb",
+          "mint": "EFZf2cDnimbTFVeJtx1qtBmUNJAEqN76R7PwPfHt3oWb",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/2V2r2iY9Uot4wf3iCnEPor6SOvFb",
+      "value": 500
+    },
+    "7lluaSJMVOYk1Pfjp8rV": {
+      "date": "2026-05-09T13:16:13+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/NRjI7Sc4sfHBomzPtKTjAjaFO16H",
+      "value": 13
+    },
+    "lLcr9GL1WYbNgOaHwUHd": {
+      "date": "2026-05-10T13:09:00+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/onU3oUJcEecoTyRlDWgETdcCDX1S",
+      "value": 17
+    },
+    "nvbwJ09yeBwYb2Fw66Tm": {
+      "date": "2026-05-11T20:54:36+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 128
+    },
+    "U2FoFEuP8FKkDFvSj7fz": {
+      "date": "2026-05-12T11:06:42+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 10
+    },
+    "I2gdRMzHVKudpQtLAvVy": {
+      "date": "2026-05-14T16:55:46+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 97
+    },
+    "COwfOEQXOCqNh6yXYe6d": {
+      "date": "2026-05-16T12:04:16+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 12
+    },
+    "7uIefgrr4isHZAnM61vA": {
+      "date": "2026-05-17T15:17:08+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 55
+    },
+    "VcVb003pmITUm8sMeUL9": {
+      "date": "2026-05-18T13:01:05+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/7U3MsPkYO2xaCUvet6zYYqy0pJf9",
+      "value": 35
+    },
+    "EWamu0jvUdsBwDppLocy": {
+      "date": "2026-05-19T14:41:57+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/z51VtFgpLCPtcchhnKXX6SYaxVrm",
+      "value": 24
+    },
+    "r4UY6y8HYQiuSB6h0xXg": {
+      "date": "2026-05-20T12:50:50+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/q8vs8ialvuJ4apG1fna88RCsXNcc",
+      "value": 162
+    },
+    "VdrOprtJ7fhophFSdbF6": {
+      "rewardId": "CzUZREN68k4tUNpfZ46p",
+      "rewardRequestId": "TJIr5T1PhbSkDjE6CgGg",
+      "rewardRequestedAt": "2026-05-23T11:03:51+02:00",
+      "rewardTitle": "Cadeau 2",
+      "rewardValueYum": 250.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Nathan Bellurier",
+      "userRef": "users/qZImt8FTjYpyV0Iqs18vr6hFpqbg",
+      "value": 250
+    },
+    "UGt9ho1R1vQlikLYpYXl": {
+      "date": "2026-05-24T13:35:05+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 51
+    },
+    "2o5Z0bgUFZqGLIeU7PAQ": {
+      "rewardId": "CzUZREN68k4tUNpfZ46p",
+      "rewardRequestId": "PcwR9VTlukAQpXsPDqHd",
+      "rewardRequestedAt": "2026-05-24T16:12:01+02:00",
+      "rewardTitle": "Cadeau 2",
+      "rewardValueYum": 250.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Margaux Mercier",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 250
+    },
+    "2bn6p2RVRRzGQplZdxrv": {
+      "date": "2026-05-25T09:02:36+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/bfmcaRNwgHWbHSrrlfhqTCOZmDAN",
+      "value": 11
+    },
+    "KQNgCdBEosrvdYVvZ2MZ": {
+      "date": "2026-05-26T10:47:00+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 64
+    },
+    "9nR4uFX0VLHZZ9dR1Ys2": {
+      "date": "2026-05-30T11:23:45+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 86
+    },
+    "Pva3MY5OEelfD4bJN7nd": {
+      "date": "2026-05-31T13:12:47+02:00",
+      "idempotencyKey": "752e7613-22eb-49b1-9f9c-b7e06328143e",
+      "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "50000000",
+          "ataFrom": "G8cqTffsgFraRVVLxeULdg4gp7qEhEHj6BGCc5B1TVmf",
+          "ataTo": "oDhPJDN93md4J98wWWTBqNFyKfBsshgzBdcwF6TwaYxE",
+          "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/d6E3UkbkZtoaSHZB9UKz8nd1s6XF",
+      "value": 50
+    },
+    "XtSjuCFUfHYSdmvTr1cO": {
+      "date": "2026-06-03T11:20:55+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/onU3oUJcEecoTyRlDWgETdcCDX1S",
+      "value": 45
+    },
+    "LQYdTdSYjmeEVIteMJ6M": {
+      "date": "2026-06-03T20:06:45+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 15
+    },
+    "LPIzCDITlbg9pwWTl4ix": {
+      "date": "2026-06-04T11:37:08+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3QDpe3Xj7Gt2h2HSFwKRc5gJ1bF8",
+      "value": 8
+    },
+    "CgGKoH3N6XKuStcwgfu3": {
+      "date": "2026-06-04T18:42:29+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XTL8NV8xfMOIJES2yGgxi1v4hCqV",
+      "value": 37
+    },
+    "rIuBpfSQ6aZYvCltk0MV": {
+      "date": "2026-06-05T10:28:13+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/IoG5opCTycClXuIF6SUvaLMIyi4X",
+      "value": 152
+    },
+    "kDysMv0Zfri3gEKcwgYj": {
+      "date": "2026-06-05T14:16:31+02:00",
+      "idempotencyKey": "34f902b7-4580-44ae-9b72-a9fe669e098d",
+      "mint": "JNMzb69AFRmAnE5TTNbWT4EvTRzrem2wyqdRX1PLqRwz",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "150000000",
+          "ataFrom": "vTbppbtfzFYFJUY2RNjktSoBvW9gb2Sedj26iU9xWC4H",
+          "ataTo": "C1BdEem1ysZWZnoaHLwFKnJc8BF3bGK3hAyJ9Jxs4iGu",
+          "mint": "JNMzb69AFRmAnE5TTNbWT4EvTRzrem2wyqdRX1PLqRwz",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/iSUGFUqSTcmtbKscWcCu36WnbRoy",
+      "value": 150
+    },
+    "Gv1pwPT3CcQW30Fc3Hxz": {
+      "date": "2026-06-07T15:22:22+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/2V2r2iY9Uot4wf3iCnEPor6SOvFb",
+      "value": 50
+    },
+    "JUgsOJDruZcwmkgFObSy": {
+      "date": "2026-06-09T15:46:04+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3Nbc4OaV0dZauGUbUqQX9Jr7eEF1",
+      "value": 70
+    },
+    "cFmmAP4jRnoj00NDLJDp": {
+      "date": "2026-06-11T12:29:31+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/pjBm7q1sRBLRswT6VWAL3JkqZEJv",
+      "value": 104
+    },
+    "fHlmdUjG0cLT9ZEmGr0m": {
+      "date": "2026-06-12T10:54:13+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 113
+    },
+    "FekvDjZQFZgbxsIwIejM": {
+      "rewardId": "CzUZREN68k4tUNpfZ46p",
+      "rewardRequestId": "ZpkMjnvhPPERxbUr7kFH",
+      "rewardRequestedAt": "2026-06-12T11:47:35+02:00",
+      "rewardTitle": "Cadeau 2",
+      "rewardValueYum": 250.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Léa Bernard",
+      "userRef": "users/3Nbc4OaV0dZauGUbUqQX9Jr7eEF1",
+      "value": 250
+    },
+    "XIvx3Ru4Hx5BVzbRhEQt": {
+      "date": "2026-06-12T17:48:14+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 34
+    },
+    "vWPvq86048hrmCmc9Kr7": {
+      "date": "2026-06-14T12:40:44+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 58
+    },
+    "ApWomXUF8t4jQuIa5nSU": {
+      "date": "2026-06-15T11:21:27+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/iSUGFUqSTcmtbKscWcCu36WnbRoy",
+      "value": 13
+    },
+    "M51Q0Y1AHxtPYxcPvCMd": {
+      "date": "2026-06-15T15:54:58+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 109
+    },
+    "7joNMNntSrW6rItp9Lgi": {
+      "date": "2026-06-15T16:07:49+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/U6nOpEo0d6sTpaHIC8CTfHGP4iIY",
+      "value": 59
+    },
+    "uuXfZ7a8ZvXYfTplEa4C": {
+      "date": "2026-06-16T18:20:54+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 22
+    },
+    "ZjU2Rhd63AysnlhyaHaJ": {
+      "date": "2026-06-18T10:31:09+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/rxvD6mvf155SxzOmzWOoMnQrwuxq",
+      "value": 78
+    },
+    "NeYr9T7UKouCv7jhHQeo": {
+      "date": "2026-06-19T12:28:49+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 14
+    },
+    "MoTUkFHKPhtx1pwI2mra": {
+      "rewardId": "CzUZREN68k4tUNpfZ46p",
+      "rewardRequestId": "ce3vIQLrl0UzSMFaXLZ4",
+      "rewardRequestedAt": "2026-06-20T12:38:15+02:00",
+      "rewardTitle": "Cadeau 2",
+      "rewardValueYum": 250.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Camille Dupont",
+      "userRef": "users/z51VtFgpLCPtcchhnKXX6SYaxVrm",
+      "value": 250
+    },
+    "X1IgW8DbfYKXHV6rP1i2": {
+      "date": "2026-06-20T17:36:42+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 64
+    },
+    "eSQNAvokZN7T779pg05C": {
+      "rewardId": "YUNdUVw4YRw81aQ1FeBv",
+      "rewardRequestId": "5n2fDWAndVTWGAW4uLZW",
+      "rewardRequestedAt": "2026-06-21T14:10:26+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Fleuriste Pétales",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Margaux Robert",
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 100
+    },
+    "XDf2kKXKQxG5kruHOvgA": {
+      "date": "2026-06-21T14:46:13+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 65
+    },
+    "zKHIsuD82KGa6lezkrcL": {
+      "date": "2026-06-22T09:56:40+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 73
+    },
+    "t6IUqvdfdEFjqPt8cIe0": {
+      "date": "2026-06-23T20:09:55+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 27
+    },
+    "Ljq3xT4tKfbITtYfwHkr": {
+      "rewardId": "qpXc5hcHPOEVBljOlOAE",
+      "rewardRequestId": "qjrikeej2KgDZQflYnrW",
+      "rewardRequestedAt": "2026-06-24T10:09:25+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Boulangerie Le Fournil",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Julie Dubois",
+      "userRef": "users/32FnmgYdlj9yv5Cc6zkpMUmegJ9D",
+      "value": 100
+    },
+    "HPZfTsm9LpvYxsyqqFxd": {
+      "date": "2026-06-26T15:06:25+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/CSMCyM4CU7TgZ0ieQCwpMSW3xD3p",
+      "value": 68
+    },
+    "KMwb9Qx6wuWgtfosXsDp": {
+      "date": "2026-06-27T09:01:38+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 109
+    },
+    "zu5bu5aI1lmFJNTe3hVE": {
+      "date": "2026-06-27T11:15:07+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0JPGJQMLmJwwpEL8xofdwkwlcr74",
+      "value": 68
+    },
+    "cfgh1Hetir0i5ScnXzr8": {
+      "date": "2026-06-28T11:29:54+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/GPblZhFZ3TvVOVxKEgoHhgM5xWWu",
+      "value": 148
+    },
+    "RAubv3PPUblO57l8J6k5": {
+      "date": "2026-07-01T13:49:07+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/d6E3UkbkZtoaSHZB9UKz8nd1s6XF",
+      "value": 15
+    },
+    "mVSXAhlqrJDPg01j2DbW": {
+      "date": "2026-07-01T16:43:35+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3QDpe3Xj7Gt2h2HSFwKRc5gJ1bF8",
+      "value": 50
+    },
+    "Y6OhZW03Wfye4mAg4IcK": {
+      "date": "2026-07-01T19:50:55+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 24
+    },
+    "cXAHHFHfpq6gOBlkkeRs": {
+      "date": "2026-07-02T11:18:09+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/CSMCyM4CU7TgZ0ieQCwpMSW3xD3p",
+      "value": 32
+    },
+    "rg754txTsHo68SXnOO9I": {
+      "rewardId": "CzUZREN68k4tUNpfZ46p",
+      "rewardRequestId": "JdvmXasj6ewizq0NwPrw",
+      "rewardRequestedAt": "2026-07-03T17:16:39+02:00",
+      "rewardTitle": "Cadeau 2",
+      "rewardValueYum": 250.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Margaux Mercier",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 250
+    },
+    "4kOB8B7jpnoO6FdMQs2K": {
+      "date": "2026-07-04T12:27:26+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/z51VtFgpLCPtcchhnKXX6SYaxVrm",
+      "value": 13
+    },
+    "6gRZOwkIDhzbe8iCgWZ3": {
+      "date": "2026-07-05T12:23:06+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 42
+    },
+    "ioye68qWgT2K1q4jLSGe": {
+      "date": "2026-07-07T09:56:56+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/IoG5opCTycClXuIF6SUvaLMIyi4X",
+      "value": 8
+    },
+    "eXY6JL792Cjz6tvpaOUP": {
+      "date": "2026-07-07T14:14:24+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 18
+    },
+    "4dFFZ5LS99EGKRHsJfJ3": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "h8oBSari7IeWacvpBSME",
+      "rewardRequestedAt": "2026-07-08T10:31:15+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Margaux Fournier",
+      "userRef": "users/GPblZhFZ3TvVOVxKEgoHhgM5xWWu",
+      "value": 100
+    },
+    "lsW3tnobKnIyN0NzDkWi": {
+      "date": "2026-07-11T11:48:45+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/2V2r2iY9Uot4wf3iCnEPor6SOvFb",
+      "value": 55
+    },
+    "f2bpyVk2G5h6CON53s4k": {
+      "date": "2026-07-12T08:32:29+02:00",
+      "idempotencyKey": "13087974-ec95-43ac-8beb-7c3445667c48",
+      "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "150000000",
+          "ataFrom": "G8cqTffsgFraRVVLxeULdg4gp7qEhEHj6BGCc5B1TVmf",
+          "ataTo": "kJzbdj3CwM2EeAqunuS5LBdGdvwRkzbNRqp9smo6ZpP4",
+          "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/p1Jf7tSgtRa1eePdjJYM6mgv4I3E",
+      "value": 150
+    },
+    "UtSSkR82g5r0GI9wya6D": {
+      "date": "2026-07-12T12:39:37+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/2V2r2iY9Uot4wf3iCnEPor6SOvFb",
+      "value": 95
+    },
+    "htXE6kHD1j5gMkiJKU2h": {
+      "date": "2026-07-12T15:35:20+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 116
+    },
+    "w98G7GkxGyS3i4W4aQYp": {
+      "date": "2026-07-13T16:56:21+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/rxvD6mvf155SxzOmzWOoMnQrwuxq",
+      "value": 41
+    },
+    "shdUsAArNYlGUXn3QLjQ": {
+      "date": "2026-07-13T17:36:33+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 11
+    },
+    "Ou9RLQBiq3x8xlGuvsY8": {
+      "date": "2026-07-14T12:57:03+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/iSUGFUqSTcmtbKscWcCu36WnbRoy",
+      "value": 51
+    },
+    "xMhVrsLUjArA1EAaGhGr": {
+      "date": "2026-07-14T12:59:34+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/bfmcaRNwgHWbHSrrlfhqTCOZmDAN",
+      "value": 18
+    },
+    "3r41u5Ie6fH4acCEQpUA": {
+      "date": "2026-07-20T10:46:01+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 53
+    },
+    "RNJLKXmt0HqOazVuHere": {
+      "date": "2026-07-20T13:00:35+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 40
+    },
+    "fMFhg5JaH6fAJxqQOeZX": {
+      "date": "2026-07-20T13:35:16+02:00",
+      "idempotencyKey": "2ea37b78-e466-4937-ada7-c95b5d4f9715",
+      "mint": "JNMzb69AFRmAnE5TTNbWT4EvTRzrem2wyqdRX1PLqRwz",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "100000000",
+          "ataFrom": "vTbppbtfzFYFJUY2RNjktSoBvW9gb2Sedj26iU9xWC4H",
+          "ataTo": "btJ7VjvVB9PpU1PyxnD8DK39STpNz3BjDXjJ8TYcYtkn",
+          "mint": "JNMzb69AFRmAnE5TTNbWT4EvTRzrem2wyqdRX1PLqRwz",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 100
+    },
+    "ssnGbquPeWqrpYJ10j5n": {
+      "date": "2026-07-20T15:21:27+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 31
+    },
+    "V0IH2McaxxAP1zeVSgKF": {
+      "date": "2026-07-22T17:51:54+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XTL8NV8xfMOIJES2yGgxi1v4hCqV",
+      "value": 59
+    },
+    "D3qNHPobUAKyRlHZyPAC": {
+      "date": "2026-07-23T18:24:39+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 23
+    },
+    "S5pMUgF8GK9xiiAoENqo": {
+      "date": "2026-07-24T18:47:41+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/q8vs8ialvuJ4apG1fna88RCsXNcc",
+      "value": 159
+    },
+    "PeC60XotrBsqpJQmd8rJ": {
+      "date": "2026-07-25T14:45:00+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 92
+    },
+    "nVXLfbNaswXX2ZRcLkIk": {
+      "date": "2026-07-25T17:44:36+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 25
+    },
+    "MyEVMqessdmsV2lk9VnT": {
+      "date": "2026-07-26T10:59:36+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3QDpe3Xj7Gt2h2HSFwKRc5gJ1bF8",
+      "value": 78
+    },
+    "psbTkIGUEt63yiLZ0sBZ": {
+      "date": "2026-07-27T18:52:44+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/CSMCyM4CU7TgZ0ieQCwpMSW3xD3p",
+      "value": 22
+    },
+    "JJylaD75T4SNL0vfAHjW": {
+      "date": "2026-07-31T16:41:09+02:00",
+      "idempotencyKey": "7b2e60e1-6ae6-4480-8b70-4f97ded44617",
+      "mint": "HZYHzw46hUvJ31Nr9hHBpVcnUc185ymzAb3vQecAU93L",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "20000000",
+          "ataFrom": "Qzsx3zPEkGj7PrcyxTgpAGxBttCyT2CpNsTtjxptGJBs",
+          "ataTo": "dLdVzNsRXvovf9q9ZhWqVjVAxoM6tgjgTRFzSNb3jyVp",
+          "mint": "HZYHzw46hUvJ31Nr9hHBpVcnUc185ymzAb3vQecAU93L",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 20
+    },
+    "BmGLSHivZKEqwArRJcWL": {
+      "rewardId": "kMtsYfZPJpsA5w3x4Gxb",
+      "rewardRequestId": "tC5riNcsD1ozhpqtq5GY",
+      "rewardRequestedAt": "2026-07-31T17:29:21+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Librairie La Plume",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Jules Dubois",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 100
+    },
+    "y9Xs5zimo6FGxPqqWKpn": {
+      "date": "2026-08-03T09:46:29+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/g9lV3G32cGh6dAuJa3pJEeyQVnsZ",
+      "value": 12
+    },
+    "0yGdnK1lE00GHfmznOEz": {
+      "date": "2026-08-04T11:41:06+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 40
+    },
+    "DmADxYxM7PX6PMFBaBAV": {
+      "date": "2026-08-04T16:13:28+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 11
+    },
+    "zjw6L8r5VpFOWOv3Tay4": {
+      "date": "2026-08-06T12:46:26+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/IoG5opCTycClXuIF6SUvaLMIyi4X",
+      "value": 14
+    },
+    "gd9PNlWDDSfm41preSiA": {
+      "date": "2026-08-06T16:13:39+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 33
+    },
+    "aUcBLdl5t5M4dFQUsp6t": {
+      "date": "2026-08-08T10:54:38+02:00",
+      "idempotencyKey": "17584f23-1fa0-4802-bbb7-1494b7e767d4",
+      "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "50000000",
+          "ataFrom": "fMY28QyvtLG4Gyd66oYu5qbr99jXcBHaxfUEbqomDnLS",
+          "ataTo": "8nVhQ6anRosZgBRcR3rBNdxjxABxACrn4TLLorVKhC8z",
+          "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/TWGkgNJqeO2GW2jXHwRkOzb2jx0n",
+      "value": 50
+    },
+    "V9ybGAGQOgvhjlskOcXZ": {
+      "date": "2026-08-09T13:17:52+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/g9lV3G32cGh6dAuJa3pJEeyQVnsZ",
+      "value": 39
+    },
+    "0ZXro8pFllQ60EBEM5pc": {
+      "date": "2026-08-09T17:15:29+02:00",
+      "idempotencyKey": "d450afa2-d8e7-4aeb-a7b3-3085178be968",
+      "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "50000000",
+          "ataFrom": "fMY28QyvtLG4Gyd66oYu5qbr99jXcBHaxfUEbqomDnLS",
+          "ataTo": "tN83W4BdUuoSY2RkUCPECJJVyA3gggGiKYTycX46JR9T",
+          "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/3YnrPf6lJOdoQdQqA5zd5SriKEc8",
+      "value": 50
+    },
+    "BeGSa69FH18uJWTVdyNh": {
+      "date": "2026-08-10T13:59:36+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/g9lV3G32cGh6dAuJa3pJEeyQVnsZ",
+      "value": 76
+    },
+    "uRzPjb2YMJz9vJezALaf": {
+      "date": "2026-08-11T13:37:51+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 37
+    },
+    "O94Gz11qKuKCagG0UUjo": {
+      "date": "2026-08-12T12:12:27+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 11
+    },
+    "pqDFN0I4l5wozAwJqJci": {
+      "rewardId": "sGY3C2eOM06dWT0y3OOB",
+      "rewardRequestId": "YnkcMNr4UTky6rT687bt",
+      "rewardRequestedAt": "2026-08-12T12:32:35+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Salon Coiffure Élégance",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Julie Morel",
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 100
+    },
+    "qZlGVTUIKu8byo9fpULt": {
+      "date": "2026-08-13T20:50:45+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/To9bsQd2TMY2eGPYkWkSsSB1qZRA",
+      "value": 50
+    },
+    "1lit0ypHwwN9q5HL3msL": {
+      "rewardId": "s4RjAh8MFPuafjwPsept",
+      "rewardRequestId": "jczUHCIkNpKFjQ2wCFHg",
+      "rewardRequestedAt": "2026-08-14T19:08:33+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Bistrot Chez Marcel",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Inès Durand",
+      "userRef": "users/CSMCyM4CU7TgZ0ieQCwpMSW3xD3p",
+      "value": 100
+    },
+    "b1GNi1s4vxbp08EvrJBd": {
+      "date": "2026-08-15T12:42:03+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/q8vs8ialvuJ4apG1fna88RCsXNcc",
+      "value": 151
+    },
+    "3KtBkoyxtTjpHpjFM9ni": {
+      "date": "2026-08-15T18:18:26+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 31
+    },
+    "p1aBPCIklKIogC5kJDKQ": {
+      "date": "2026-08-15T18:54:48+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 21
+    },
+    "lAngZ2I2SDX5j9DAtj0W": {
+      "date": "2026-08-15T20:26:02+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 39
+    },
+    "QuXwZXCZDkjMXjSEYgcw": {
+      "date": "2026-08-16T16:01:09+02:00",
+      "idempotencyKey": "9f8cc29f-fd35-4c5f-9347-9a3b479bc637",
+      "mint": "JWGx5Vtxwc74ibv16qwGBTYXExSz4BR1RHssWKUmoscj",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "200000000",
+          "ataFrom": "nYADKE4epb4pM44eXZwaB4Z6wC5f5kxGS8ydGef3g6Tj",
+          "ataTo": "kg897SQsNcQqADfZSZ3339nNtXaWAfzZ9MgMBSgpvLeN",
+          "mint": "JWGx5Vtxwc74ibv16qwGBTYXExSz4BR1RHssWKUmoscj",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 200
+    },
+    "3IPJtU1Pw1rZfJkoRoaY": {
+      "rewardId": "CzUZREN68k4tUNpfZ46p",
+      "rewardRequestId": "Eoy4xFZgvRs74Xd8fUlA",
+      "rewardRequestedAt": "2026-08-18T09:06:51+02:00",
+      "rewardTitle": "Cadeau 2",
+      "rewardValueYum": 250.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Hugo Mercier",
+      "userRef": "users/2V2r2iY9Uot4wf3iCnEPor6SOvFb",
+      "value": 250
+    },
+    "EDLyQjEk0O6QaYcoZbUB": {
+      "rewardId": "CzUZREN68k4tUNpfZ46p",
+      "rewardRequestId": "rHiApunEwvlCs2EW7gGS",
+      "rewardRequestedAt": "2026-08-20T10:55:43+02:00",
+      "rewardTitle": "Cadeau 2",
+      "rewardValueYum": 250.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Louis Bonnet",
+      "userRef": "users/q8vs8ialvuJ4apG1fna88RCsXNcc",
+      "value": 250
+    },
+    "H3hR8sw0PXcnrq3egaqM": {
+      "date": "2026-08-20T11:03:47+02:00",
+      "idempotencyKey": "f122d458-f521-4f35-a358-c4d3fc76627b",
+      "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "20000000",
+          "ataFrom": "aiJgtbrXWUuoeJMwGv6JyVGqWdgjRN2YwMCYEPtHNJyf",
+          "ataTo": "uM2hQx3tpMkVFfYSpgs6PUXjwmz7oRKfDnAxaydswnZ3",
+          "mint": "emvhG7mrLwkft8sds3PbUjQ5ZiN1wTuY7UQhzvWnAUCo",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/qqFhXE9higygjBY3eCoYXQvBWyEW",
+      "value": 20
+    },
+    "DMJDOLCeQKtdbH57fCcW": {
+      "date": "2026-08-20T12:47:31+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/opVEVGjrYSQu2q96m3JVFlqJ6WT9",
+      "value": 27
+    },
+    "0EkXHgr5DLOzhC9ZE4d3": {
+      "date": "2026-08-20T18:41:43+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ot3GcKsT5BCUyDSWXbJPhakryLKL",
+      "value": 61
+    },
+    "iKb8qAPTC88h5ySqicIk": {
+      "date": "2026-08-21T12:14:31+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/CSMCyM4CU7TgZ0ieQCwpMSW3xD3p",
+      "value": 82
+    },
+    "Sd2HeD3oll8nEe4MgH3r": {
+      "rewardId": "CzUZREN68k4tUNpfZ46p",
+      "rewardRequestId": "hTaD32JIMVak56dJU3tL",
+      "rewardRequestedAt": "2026-08-21T12:17:53+02:00",
+      "rewardTitle": "Cadeau 2",
+      "rewardValueYum": 250.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Clara David",
+      "userRef": "users/IoG5opCTycClXuIF6SUvaLMIyi4X",
+      "value": 250
+    },
+    "SMysnRDdp8AEYqRq26qX": {
+      "date": "2026-08-22T08:44:51+02:00",
+      "idempotencyKey": "e226a768-de0e-4c53-8ae0-fd7a04e25132",
+      "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "20000000",
+          "ataFrom": "fMY28QyvtLG4Gyd66oYu5qbr99jXcBHaxfUEbqomDnLS",
+          "ataTo": "iRFRZn7zMYxfb6CDZWcn23GaLNYSpB2PkPPhLGZJt4hH",
+          "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/bGvvXzIjDl9jjVqHaW3q8wb36uD9",
+      "value": 20
+    },
+    "wx4Zgu7v10YIH9GyBIJW": {
+      "rewardId": "YUNdUVw4YRw81aQ1FeBv",
+      "rewardRequestId": "xrPDr1VbmvAbeSSfFwbP",
+      "rewardRequestedAt": "2026-08-22T12:12:09+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Fleuriste Pétales",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Margaux Robert",
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 100
+    },
+    "LPRxH3QsPq0bMetyzGsu": {
+      "date": "2026-08-23T12:50:27+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 47
+    },
+    "iZ8bHONGWULAZpUAYNdO": {
+      "date": "2026-08-23T17:00:30+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/1es1IwtecnA5FBQN1Jj8umhbHxSP",
+      "value": 7
+    },
+    "sGC5KfI0tvuaGQnMMH72": {
+      "date": "2026-08-24T17:54:29+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/zjXFyZAQiHdXrvrQlY0o8XGrOeBn",
+      "value": 70
+    },
+    "dquk0QWQlFxgBHvqdLyL": {
+      "date": "2026-08-26T16:29:40+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qZImt8FTjYpyV0Iqs18vr6hFpqbg",
+      "value": 167
+    },
+    "cuscUETCztHB2VpGrzK7": {
+      "date": "2026-08-27T09:54:50+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/g9lV3G32cGh6dAuJa3pJEeyQVnsZ",
+      "value": 57
+    },
+    "WMUWmpBxTKWn0zcnJcC7": {
+      "date": "2026-08-28T10:13:33+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3Nbc4OaV0dZauGUbUqQX9Jr7eEF1",
+      "value": 49
+    },
+    "koB4uuq0S8FNcme3eKO1": {
+      "date": "2026-08-28T11:11:42+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 36
+    },
+    "a4tTUludwqcnzQV963zL": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "LFvmQ3rGbiBAZHAKpeds",
+      "rewardRequestedAt": "2026-08-29T11:05:29+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Nathan Bellurier",
+      "userRef": "users/qZImt8FTjYpyV0Iqs18vr6hFpqbg",
+      "value": 100
+    },
+    "doqsW2EyiZN9b0NfRU1S": {
+      "rewardId": "CzUZREN68k4tUNpfZ46p",
+      "rewardRequestId": "jkIk2fyV5rwDCGoy1dBH",
+      "rewardRequestedAt": "2026-09-01T16:52:43+02:00",
+      "rewardTitle": "Cadeau 2",
+      "rewardValueYum": 250.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Hugo Mercier",
+      "userRef": "users/2V2r2iY9Uot4wf3iCnEPor6SOvFb",
+      "value": 250
+    },
+    "PbslZoUtYZYbiNqLeIMj": {
+      "date": "2026-09-02T12:36:39+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 74
+    },
+    "iftkTe0BXVrHalTy5u3s": {
+      "date": "2026-09-02T16:28:02+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 50
+    },
+    "0B8j8ROJV5ZqIFuYh9rn": {
+      "date": "2026-09-03T10:03:15+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/bGvvXzIjDl9jjVqHaW3q8wb36uD9",
+      "value": 24
+    },
+    "uUyfTQj2kDZGsKDN0Qe1": {
+      "date": "2026-09-04T13:23:39+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 37
+    },
+    "Cqk1mTV6FDGaLKrSnqss": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "9dvlX7CFxTUX5Y0Ewb1j",
+      "rewardRequestedAt": "2026-09-04T15:00:38+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Lina Bellurier",
+      "userRef": "users/pjBm7q1sRBLRswT6VWAL3JkqZEJv",
+      "value": 100
+    },
+    "d4y6CfO6AoOsOdnNPevx": {
+      "date": "2026-09-04T18:46:50+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3QDpe3Xj7Gt2h2HSFwKRc5gJ1bF8",
+      "value": 164
+    },
+    "BlCI1XWzvlBw5oVYGbWW": {
+      "rewardId": "qpXc5hcHPOEVBljOlOAE",
+      "rewardRequestId": "WDqPPPpTlF6sE3THVKBi",
+      "rewardRequestedAt": "2026-09-05T18:51:30+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Boulangerie Le Fournil",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Julie Dubois",
+      "userRef": "users/32FnmgYdlj9yv5Cc6zkpMUmegJ9D",
+      "value": 100
+    },
+    "mJXxFPKfFrnV7woDDWpJ": {
+      "date": "2026-09-07T13:37:33+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 104
+    },
+    "A9bMs6I4pTK374RFpXQF": {
+      "date": "2026-09-10T11:20:12+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/2V2r2iY9Uot4wf3iCnEPor6SOvFb",
+      "value": 67
+    },
+    "FT1rj3dK5c9HeqiPPNKw": {
+      "date": "2026-09-10T14:58:39+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qqFhXE9higygjBY3eCoYXQvBWyEW",
+      "value": 31
+    },
+    "0xLnqgQKurV7dmlEOYYI": {
+      "date": "2026-09-11T10:02:00+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 16
+    },
+    "QXXjj7zQWBaHW3r9mMkk": {
+      "date": "2026-09-12T13:12:00+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/ykNE1wjNlN03OVxJy5mAR2JIiQzL",
+      "value": 24
+    },
+    "IHs3RVhahNsNnDGkuohF": {
+      "date": "2026-09-14T12:37:42+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/pjBm7q1sRBLRswT6VWAL3JkqZEJv",
+      "value": 121
+    },
+    "uEq9i0YMhrfxjJnSUapU": {
+      "date": "2026-09-14T16:23:49+02:00",
+      "idempotencyKey": "1111ee29-a8ad-4539-85f0-786a18a440bd",
+      "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "20000000",
+          "ataFrom": "fMY28QyvtLG4Gyd66oYu5qbr99jXcBHaxfUEbqomDnLS",
+          "ataTo": "3v9Cx3D7YD73divRjYagmeH4QFfn51EiYyv6Wth4Qcpy",
+          "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/mJEIRnoljtUYmhSdgmbGysH2pp4x",
+      "value": 20
+    },
+    "9vmufTn0nXsr9srZzTFI": {
+      "date": "2026-09-16T09:43:43+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qZImt8FTjYpyV0Iqs18vr6hFpqbg",
+      "value": 77
+    },
+    "Kg2e2f3KEwfUPVRDgOjp": {
+      "date": "2026-09-16T20:21:57+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 73
+    },
+    "wWjelk8qtarv51iS42bz": {
+      "date": "2026-09-18T14:37:32+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/U6nOpEo0d6sTpaHIC8CTfHGP4iIY",
+      "value": 15
+    },
+    "g5BHq7iL9BRyNP1t14lc": {
+      "date": "2026-09-22T09:40:45+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 70
+    },
+    "1vrZUHrkiIU19yNwClLV": {
+      "rewardId": "eSCOStSs3dErO7Qyyolq",
+      "rewardRequestId": "HRJwaKsXjKcP7lCIGy2o",
+      "rewardRequestedAt": "2026-09-22T17:20:16+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Yoga Studio Lotus",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Théo Bellurier",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 100
+    },
+    "nyWOql0LYTusSILuA8s8": {
+      "date": "2026-09-25T14:24:17+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/To9bsQd2TMY2eGPYkWkSsSB1qZRA",
+      "value": 46
+    },
+    "8q1KAHxFpt6YZtl5Fh6M": {
+      "date": "2026-09-25T14:32:40+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 42
+    },
+    "B4fFAAL7Ftpl4Saszyxe": {
+      "date": "2026-09-25T17:06:02+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 103
+    },
+    "oLUoDAcRNwxKkwKfywxF": {
+      "date": "2026-09-26T13:31:48+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/IoG5opCTycClXuIF6SUvaLMIyi4X",
+      "value": 31
+    },
+    "pvfdKuyWKIuifL64ip9D": {
+      "date": "2026-09-26T15:26:35+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/NRjI7Sc4sfHBomzPtKTjAjaFO16H",
+      "value": 24
+    },
+    "xr0UPT4JqhOaTRDj8l4v": {
+      "date": "2026-09-27T13:05:43+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/jCdFUQUHxZ3g0Aq3idaDMhXnwfoc",
+      "value": 42
+    },
+    "FdczkcF2fcUHfvpBGZaC": {
+      "date": "2026-09-27T13:14:14+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/6R1KQ608e9zSv3VzHd9EJw9O3rur",
+      "value": 25
+    },
+    "fH2u3JHWFN3SL1Kvg0Rk": {
+      "date": "2026-09-28T14:43:31+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/opVEVGjrYSQu2q96m3JVFlqJ6WT9",
+      "value": 26
+    },
+    "Cf37BVbLaB3hUYQFHGiK": {
+      "date": "2026-09-28T16:28:41+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 61
+    },
+    "bZb9eYACiMuX8A5Uw1hM": {
+      "date": "2026-09-28T18:01:21+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/IoG5opCTycClXuIF6SUvaLMIyi4X",
+      "value": 4
+    },
+    "oRhcaP8LnsCmLtfn8Fo0": {
+      "rewardId": "z7MbHiOpJ6R0JEDKyTmv",
+      "rewardRequestId": "WaAjPMHhGnX3wigOdxoq",
+      "rewardRequestedAt": "2026-09-29T12:27:44+02:00",
+      "rewardTitle": "Cadeau 2",
+      "rewardValueYum": 250.0,
+      "sellerName": "Yoga Studio Lotus",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Théo Bellurier",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 250
+    },
+    "o6RaLjdtkw6IML1YSjfC": {
+      "date": "2026-09-29T16:18:11+02:00",
+      "idempotencyKey": "7e7d5e88-4dcd-4534-95d0-3545d5a76023",
+      "mint": "JWGx5Vtxwc74ibv16qwGBTYXExSz4BR1RHssWKUmoscj",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "100000000",
+          "ataFrom": "nYADKE4epb4pM44eXZwaB4Z6wC5f5kxGS8ydGef3g6Tj",
+          "ataTo": "cpWF2s1AHLhvhX8ijzKTCYmiG28qJY5fpQeXdUxHhkXm",
+          "mint": "JWGx5Vtxwc74ibv16qwGBTYXExSz4BR1RHssWKUmoscj",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/0JPGJQMLmJwwpEL8xofdwkwlcr74",
+      "value": 100
+    },
+    "Sw7cYZ0qBeKiOIvZyz2i": {
+      "date": "2026-09-30T13:50:43+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/q8vs8ialvuJ4apG1fna88RCsXNcc",
+      "value": 97
+    },
+    "q3bkg5aRBselBUYkYUkG": {
+      "date": "2026-09-30T20:04:23+02:00",
+      "idempotencyKey": "34b6685d-acd4-480a-b0dc-75fb199d5089",
+      "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "150000000",
+          "ataFrom": "fMY28QyvtLG4Gyd66oYu5qbr99jXcBHaxfUEbqomDnLS",
+          "ataTo": "ZJArW78HYYFh927p4v5Yk2CRfkMALgg7q5jqarYsWDKj",
+          "mint": "x1ko8kybqJriN8KUBW1oyoHZqCZ7xhLvhZfDAQqBbra1",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/32FnmgYdlj9yv5Cc6zkpMUmegJ9D",
+      "value": 150
+    },
+    "yj92bzOOQHSFHFVvl7Mv": {
+      "date": "2026-10-01T13:24:49+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qoGxlvwVICWiV0pL1xrdseoLzIEt",
+      "value": 7
+    },
+    "36gra0JmGLe5nmC4yigw": {
+      "rewardId": "kMtsYfZPJpsA5w3x4Gxb",
+      "rewardRequestId": "FeqI5mi0A58xrpbhaX3C",
+      "rewardRequestedAt": "2026-10-02T20:29:41+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Librairie La Plume",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Louis Thomas",
+      "userRef": "users/XGrXi5pWDZRM9H820dFqNpomBDyV",
+      "value": 100
+    },
+    "2looJOHIZCRM7JbBnMF3": {
+      "date": "2026-10-05T11:13:04+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/HzXb4Zvc59YVLfsfX7zhRzFubFbm",
+      "value": 18
+    },
+    "WyEp0TgzTbqiUMaZQngd": {
+      "date": "2026-10-05T13:00:43+02:00",
+      "sellerRef": "sellers/FwD3HJoKyrbmEYYmdhQj",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/32FnmgYdlj9yv5Cc6zkpMUmegJ9D",
+      "value": 25
+    },
+    "jKVjb9dOzZoLLoqbZBvn": {
+      "date": "2026-10-06T11:51:18+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/g9lV3G32cGh6dAuJa3pJEeyQVnsZ",
+      "value": 40
+    },
+    "xFJT8arKDn9ULBtDTYGU": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "a5UQY805HDMPwmlPfgwg",
+      "rewardRequestedAt": "2026-10-07T10:20:25+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Julie Petit",
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 100
+    },
+    "PkJbT6mVciINpIlirzM3": {
+      "date": "2026-10-08T19:55:53+02:00",
+      "idempotencyKey": "e60d7a94-b483-4162-b043-a39a4f1a84cb",
+      "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+      "origin": "transferSplToUser",
+      "reason": "GIFT_CARD",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "transfers": [
+        {
+          "amountRaw": "50000000",
+          "ataFrom": "G8cqTffsgFraRVVLxeULdg4gp7qEhEHj6BGCc5B1TVmf",
+          "ataTo": "a9UrAidBM5cbo8CMvyAo2qMyTTLVpuzhpJArD79C2qgg",
+          "mint": "nb9J34cKm9hxqY7x1dKXXVNC4HxX8u5SY5dhk4AAtdL6",
+          "type": "inscription"
+        }
+      ],
+      "userRef": "users/bGvvXzIjDl9jjVqHaW3q8wb36uD9",
+      "value": 50
+    },
+    "0BsM2BNepJpPb1o2yiMF": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "xdJebBHK5Jvsc9feB3cl",
+      "rewardRequestedAt": "2026-10-08T20:58:51+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Nathan Bellurier",
+      "userRef": "users/qZImt8FTjYpyV0Iqs18vr6hFpqbg",
+      "value": 100
+    },
+    "MHyJr296efLKq7CDpXSN": {
+      "rewardId": "eSCOStSs3dErO7Qyyolq",
+      "rewardRequestId": "QVnz4wdCGvD7iLKyBfgH",
+      "rewardRequestedAt": "2026-10-11T12:28:04+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Yoga Studio Lotus",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Théo Bellurier",
+      "userRef": "users/xIwQSUHAfvbLIYitOgj1qzWEZ3vC",
+      "value": 100
+    },
+    "tlfF5gczDdIgadkDjdrz": {
+      "date": "2026-10-11T14:34:21+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 99
+    },
+    "k11ZDVAGo2tba2fvlmuj": {
+      "rewardId": "iuPKdYR7osjOrU1xxDO0",
+      "rewardRequestId": "CfZfglun7r503fOtDhBb",
+      "rewardRequestedAt": "2026-10-11T15:00:21+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Massage By Vai",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Nathan Bellurier",
+      "userRef": "users/qZImt8FTjYpyV0Iqs18vr6hFpqbg",
+      "value": 100
+    },
+    "aXoqPJwwhayOIzba6a5d": {
+      "date": "2026-10-12T18:43:41+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/XTL8NV8xfMOIJES2yGgxi1v4hCqV",
+      "value": 43
+    },
+    "Q9pyxlkOuDleKhounx1Y": {
+      "date": "2026-10-13T09:11:31+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/4bvUmQBFO9r13kl8Bwr0RkCwwLeh",
+      "value": 38
+    },
+    "SQMCBnFD8mq51N8moHt9": {
+      "rewardId": "kMtsYfZPJpsA5w3x4Gxb",
+      "rewardRequestId": "F2mIYqw5pkz9L5HsLQSd",
+      "rewardRequestedAt": "2026-10-13T10:46:46+02:00",
+      "rewardTitle": "Cadeau 1",
+      "rewardValueYum": 100.0,
+      "sellerName": "Librairie La Plume",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "REWARD_PICKUP",
+      "userName": "Jules Richard",
+      "userRef": "users/bfmcaRNwgHWbHSrrlfhqTCOZmDAN",
+      "value": 100
+    },
+    "HW0Y0mWYL1xzsAHdX7Mc": {
+      "date": "2026-10-13T15:02:00+02:00",
+      "sellerRef": "sellers/5kMQCtbAh7ziru8vvqMX",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/iPT9zye51MXr8kcdxSxYgha9K0Mz",
+      "value": 10
+    },
+    "DW8pqYyhUsaaJTYLwieP": {
+      "date": "2026-10-14T18:08:41+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/jCdFUQUHxZ3g0Aq3idaDMhXnwfoc",
+      "value": 48
+    },
+    "IfOUjypwWz5cuMBsYWuI": {
+      "date": "2026-10-15T13:11:54+02:00",
+      "sellerRef": "sellers/MNveRulwhmSG1MSOXLTA",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3BIAWyyPlUBLQDIvahHvEecxXglG",
+      "value": 47
+    },
+    "R5pa4eHfn8pWcsbBKSuM": {
+      "date": "2026-10-16T16:28:20+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/qZImt8FTjYpyV0Iqs18vr6hFpqbg",
+      "value": 120
+    },
+    "QsTg9iq4YlTuaw47u3FG": {
+      "date": "2026-10-17T16:21:11+02:00",
+      "sellerRef": "sellers/ecQwP1oRxxhfoPRcEtSP",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 55
+    },
+    "ukB2QKlDJUd4sIWKDRXa": {
+      "date": "2026-10-17T18:44:57+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/0JPGJQMLmJwwpEL8xofdwkwlcr74",
+      "value": 25
+    },
+    "oth3LkfNq90v8dR7oizn": {
+      "date": "2026-10-18T13:38:54+02:00",
+      "sellerRef": "sellers/x0K9TGlB7Tkr69YZ8tME",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/32FnmgYdlj9yv5Cc6zkpMUmegJ9D",
+      "value": 75
+    },
+    "JS3qIIAEpBJu4fqbIFIp": {
+      "date": "2026-10-20T08:01:29+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/FvhNYadVKXTuUx8kmF4DJKwnDrFR",
+      "value": 78
+    },
+    "RvN7vZsTAK0fAGExsaha": {
+      "date": "2026-10-20T16:43:59+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/DPaoyndEH15fmiBogkPtJSbAnWPk",
+      "value": 143
+    },
+    "RDUdjaEeBaoO64BRj9lr": {
+      "date": "2026-10-21T11:03:25+02:00",
+      "sellerRef": "sellers/84IQH4GvjJRSmNtVNro2",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/nImYJKL1sxnz5KucCaXruPcnSwvy",
+      "value": 37
+    },
+    "YNZL0AXAEWBjHJScMol6": {
+      "date": "2026-10-21T16:07:55+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/3QDpe3Xj7Gt2h2HSFwKRc5gJ1bF8",
+      "value": 157
+    },
+    "wRr6tWMF0noTztOOf9XC": {
+      "date": "2026-10-22T17:34:27+02:00",
+      "sellerRef": "sellers/DrppGDZuVz3GPMMicIbL",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/iPT9zye51MXr8kcdxSxYgha9K0Mz",
+      "value": 13
+    },
+    "O18hpValVppyUflqsh1j": {
+      "date": "2026-10-24T17:32:02+02:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/GPblZhFZ3TvVOVxKEgoHhgM5xWWu",
+      "value": 116
+    },
+    "0AvNlECbWsEiD75E7eCS": {
+      "date": "2026-10-26T14:24:20+01:00",
+      "sellerRef": "sellers/oHBvRPOIvGrv5iFlbCBF",
+      "status": "OK",
+      "type": "BUY",
+      "userRef": "users/pc6RLlbo0fFeWaVUqG2KVasfSq8Z",
+      "value": 112
+    }
+  }
+}

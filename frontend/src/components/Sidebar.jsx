@@ -34,7 +34,7 @@ export default function Sidebar({
           ['Customers', Users],
           ['Recommendations', Sparkles],
           ['Campaigns', Send],
-          ['Storefront', Store],
+          // ['Storefront', Store],
         ].map(([label, Icon]) => (
           <button
             key={label}
@@ -44,16 +44,16 @@ export default function Sidebar({
             <Icon size={18} />
             <span>{label}</span>
             {label === 'Customers' && <span className="nav-count">{activeCustomersCount}</span>}
-            {label === 'Storefront' && catalogCount > 0 && <span className="nav-count">{catalogCount}</span>}
+            {/* {label === 'Storefront' && catalogCount > 0 && <span className="nav-count">{catalogCount}</span>} */}
           </button>
         ))}
-        <button
+        {/* <button
           className={activeTab === 'Shopper preview' ? 'nav-item active' : 'nav-item'}
           onClick={() => setActiveTab('Shopper preview')}
         >
           <ShoppingBag size={18} />
           <span>Shopper preview</span>
-        </button>
+        </button> */}
       </nav>
       <div className="sidebar-bottom">
         <button className="nav-item" onClick={onOpenHelp}>

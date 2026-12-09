@@ -36,6 +36,57 @@ export default function ImportTransactionsModal({ onClose, onImportSuccess }) {
     }
   }
 
+  const parseRawData = (text) => {
+    if (!text || !text.trim()) return []
+    const trimmed = text.trim()
+    if (trimmed.startsWith('[') || trimmed.startsWith('{')) {
+      const parsed = JSON.parse(trimmed)
+      if (Array.isArray(parsed)) {
+        return parsed.map((item) => ({
+          customer_id: item.customer_id || item.userRef || item.user || 'unknown',
+          product_id: item.product_id || item.rewardId || item.sellerRef || 'prod_01',
+          amount: parseFloat(item.amount || item.amountEur || 50),
+          purchased_at: item.purchased_at || item.timestamp || new Date().toISOString(),
+        }))
+      }
+      if (parsed && typeof parsed === 'object') {
+        if (parsed.transactions && typeof parsed.transactions === 'object') {
+          return Object.values(parsed.transactions).map((tx) => ({
+            customer_id: tx.userRef || tx.customer_id || 'unknown',
+            product_id: tx.rewardId || tx.sellerRef || tx.product_id || 'prod_01',
+            amount: parseFloat(tx.amountEur || tx.amount || 0),
+            purchased_at: tx.timestamp || tx.purchased_at || new Date().toISOString(),
+          }))
+        }
+        return [{
+          customer_id: parsed.customer_id || parsed.userRef || 'unknown',
+          product_id: parsed.product_id || parsed.rewardId || parsed.sellerRef || 'prod_01',
+          amount: parseFloat(parsed.amount || parsed.amountEur || 50),
+          purchased_at: parsed.purchased_at || parsed.timestamp || new Date().toISOString(),
+        }]
+      }
+    } else {
+      const lines = trimmed.split('\n').filter(Boolean)
+      if (lines.length > 1) {
+        const headers = lines[0].split(',').map((h) => h.trim().toLowerCase().replace(/"/g, ''))
+        return lines.slice(1).map((line) => {
+          const vals = line.split(',').map((v) => v.trim().replace(/"/g, ''))
+          const obj = {}
+          headers.forEach((h, i) => {
+            obj[h] = vals[i]
+          })
+          return {
+            customer_id: obj.customer_id || obj.userref || obj.customer || 'unknown',
+            product_id: obj.product_id || obj.rewardid || obj.sellerref || obj.product || 'prod_01',
+            amount: parseFloat(obj.amount || obj.amounteur || obj.price || 50),
+            purchased_at: obj.purchased_at || obj.timestamp || obj.date || new Date().toISOString(),
+          }
+        })
+      }
+    }
+    return []
+  }
+
   const handleFileUpload = (e) => {
     const uploadedFile = e.target.files?.[0]
     if (!uploadedFile) return
@@ -43,31 +94,9 @@ export default function ImportTransactionsModal({ onClose, onImportSuccess }) {
     setError('')
     const reader = new FileReader()
     reader.onload = (evt) => {
-      const text = evt.target.result
       try {
-        if (text.trim().startsWith('[') || text.trim().startsWith('{')) {
-          const parsed = JSON.parse(text)
-          setTransactions(Array.isArray(parsed) ? parsed : [parsed])
-        } else {
-          const lines = text.trim().split('\n').filter(Boolean)
-          if (lines.length > 1) {
-            const headers = lines[0].split(',').map((h) => h.trim().toLowerCase().replace(/"/g, ''))
-            const parsed = lines.slice(1).map((line) => {
-              const vals = line.split(',').map((v) => v.trim().replace(/"/g, ''))
-              const obj = {}
-              headers.forEach((h, i) => {
-                obj[h] = vals[i]
-              })
-              return {
-                customer_id: obj.customer_id || obj.customerid || obj.customer || 'cus_unknown',
-                product_id: obj.product_id || obj.productid || obj.product || 'prod_bundle_01',
-                amount: parseFloat(obj.amount || obj.price || obj.spend || 50),
-                purchased_at: obj.purchased_at || obj.date || new Date().toISOString(),
-              }
-            })
-            setTransactions(parsed)
-          }
-        }
+        const parsed = parseRawData(evt.target.result)
+        setTransactions(parsed)
       } catch (parseErr) {
         setError('Error parsing uploaded file: ' + parseErr.message)
       }
@@ -79,34 +108,7 @@ export default function ImportTransactionsModal({ onClose, onImportSuccess }) {
     setPasteText(val)
     setError('')
     try {
-      const trimmed = val.trim()
-      if (!trimmed) {
-        setTransactions([])
-        return
-      }
-      if (trimmed.startsWith('[') || trimmed.startsWith('{')) {
-        const parsed = JSON.parse(trimmed)
-        setTransactions(Array.isArray(parsed) ? parsed : [parsed])
-      } else {
-        const lines = trimmed.split('\n').filter(Boolean)
-        if (lines.length > 1) {
-          const headers = lines[0].split(',').map((h) => h.trim().toLowerCase().replace(/"/g, ''))
-          const parsed = lines.slice(1).map((line) => {
-            const vals = line.split(',').map((v) => v.trim().replace(/"/g, ''))
-            const obj = {}
-            headers.forEach((h, i) => {
-              obj[h] = vals[i]
-            })
-            return {
-              customer_id: obj.customer_id || obj.customerid || obj.customer || 'cus_unknown',
-              product_id: obj.product_id || obj.productid || obj.product || 'prod_bundle_01',
-              amount: parseFloat(obj.amount || obj.price || obj.spend || 50),
-              purchased_at: obj.purchased_at || obj.date || new Date().toISOString(),
-            }
-          })
-          setTransactions(parsed)
-        }
-      }
+      setTransactions(parseRawData(val))
     } catch {
       // User may still be typing
     }

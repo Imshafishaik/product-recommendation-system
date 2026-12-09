@@ -24,11 +24,15 @@ def get_customers(
         query += " AND (LOWER(name) LIKE LOWER(?) OR LOWER(id) LIKE LOWER(?))"
         params.extend([f"%{search}%", f"%{search}%"])
 
-    query += " ORDER BY CASE WHEN id <= 'cus_005' THEN 0 ELSE 1 END, health_score DESC LIMIT ? OFFSET ?"
+    query += " ORDER BY health_score DESC, monetary DESC LIMIT ? OFFSET ?"
     params.extend([limit, offset])
 
     cur.execute(query, params)
-    rows = [dict(row) for row in cur.fetchall()]
+    rows = []
+    for row in cur.fetchall():
+        d = dict(row)
+        d["customer_id"] = d["id"]
+        rows.append(d)
     conn.close()
     return rows
 
@@ -57,8 +61,10 @@ def get_customer_detail(customer_id: str) -> dict[str, Any]:
     conn.close()
 
     recommendations = get_customer_recommendations(customer_id)
+    cust_dict = dict(customer)
+    cust_dict["customer_id"] = cust_dict["id"]
     return {
-        **dict(customer),
+        **cust_dict,
         "transactions": transactions,
         "recommendations": recommendations,
     }

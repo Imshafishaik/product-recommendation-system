@@ -36,10 +36,11 @@ with urllib.request.urlopen(req) as resp:
 print(f"[PASS] Catalog count: {len(catalog)}, first product: {catalog[0]['name']}")
 
 # 5. Shopper Recommendations with Cart
-req = urllib.request.Request(f"{base}/api/v1/shopper/cus_001/recommendations?cart_product_ids=prod_bundle_01", headers=headers)
+cust_id = first_cust['customer_id']
+req = urllib.request.Request(f"{base}/api/v1/shopper/{cust_id}/recommendations?cart_product_ids=oHBvRPOIvGrv5iFlbCBF", headers=headers)
 with urllib.request.urlopen(req) as resp:
     shopper_recs = json.loads(resp.read().decode())
-print(f"[PASS] Shopper recs count: {len(shopper_recs)}, top rec: {shopper_recs[0]['name']} - {shopper_recs[0]['reason']}")
+print(f"[PASS] Shopper recs for {first_cust['name']} ({cust_id}): count {len(shopper_recs)}, top rec: {shopper_recs[0]['name']} - {shopper_recs[0]['reason']}")
 
 # 6. Cart event
 cart_event = {"customer_id": "cus_001", "product_id": "prod_bundle_01", "event": "add_to_cart", "occurred_at": "2026-10-19T14:00:00Z"}

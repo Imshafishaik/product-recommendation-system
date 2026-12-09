@@ -98,7 +98,6 @@ class PostgresCursorWrapper:
         self.cur = cur
 
     def execute(self, sql: str, params: Any = None):
-        # Convert SQLite '?' placeholders to PostgreSQL '%s'
         pg_sql = sql.replace("?", "%s")
         if params is not None:
             if isinstance(params, list):
@@ -124,7 +123,6 @@ class SQLiteCursorWrapper:
         self.cur = cur
 
     def execute(self, sql: str, params: Any = None):
-        # Convert '%s' to '?' if needed
         sqlite_sql = sql.replace("%s", "?")
         if params is not None:
             if isinstance(params, list):
@@ -181,86 +179,181 @@ def verify_password(plain_password: str, hashed_or_plain: str) -> bool:
 
 
 CORE_PRODUCTS = [
-    {
-        "id": "prod_bundle_01",
-        "name": "Weekend discovery bundle",
-        "category": "Lifestyle",
-        "price": 64.00,
-        "reason": "Complements your recent purchases",
-    },
-    {
-        "id": "prod_reward_04",
-        "name": "Double points on essentials",
-        "category": "Rewards",
-        "price": 42.50,
-        "reason": "Popular with your customer segment",
-    },
-    {
-        "id": "prod_spring_02",
-        "name": "Spring edit overshirt",
-        "category": "Fashion",
-        "price": 89.00,
-        "reason": "Frequently bought with your saved items",
-    },
-    {
-        "id": "prod_home_07",
-        "name": "Linen weekend tote",
-        "category": "Accessories",
-        "price": 36.00,
-        "reason": "A lightweight match for your basket",
-    },
-    {
-        "id": "prod_acc_03",
-        "name": "Silk twill scarf",
-        "category": "Accessories",
-        "price": 48.00,
-        "reason": "Complements classic lifestyle items",
-    },
-    {
-        "id": "prod_home_09",
-        "name": "Cedar & amber scented candle",
-        "category": "Home",
-        "price": 29.50,
-        "reason": "Frequently paired with relaxation bundles",
-    },
-    {
-        "id": "prod_fash_05",
-        "name": "Organic cotton chore jacket",
-        "category": "Fashion",
-        "price": 115.00,
-        "reason": "Trending in the fashion edit",
-    },
-    {
-        "id": "prod_rew_02",
-        "name": "VIP early access pass",
-        "category": "Rewards",
-        "price": 15.00,
-        "reason": "Boosts engagement for active shoppers",
-    },
+    {"id": "seller_oHBvRPOIvGrv5iFlbCBF", "name": "Massage By Vai - Bon d'Achat", "category": "Massage & Bien-être", "price": 50.0, "reason": "Soin et massage bien-être sur mesure"},
+    {"id": "iuPKdYR7osjOrU1xxDO0", "name": "Massage By Vai - Cadeau 1", "category": "Massage & Bien-être", "price": 100.0, "reason": "Récompense découverte offerte par Massage By Vai"},
+    {"id": "CzUZREN68k4tUNpfZ46p", "name": "Massage By Vai - Cadeau 2", "category": "Massage & Bien-être", "price": 250.0, "reason": "Pack fidélité exclusif offert par Massage By Vai"},
+    {"id": "dJQIPvjiQvlb5lZXOIgf", "name": "Massage By Vai - Cadeau Premium", "category": "Massage & Bien-être", "price": 500.0, "reason": "Expérience prestige offerte par Massage By Vai"},
+    {"id": "seller_DrppGDZuVz3GPMMicIbL", "name": "Café des Arts - Dégustation Café", "category": "Café & Boissons", "price": 25.0, "reason": "Cafés de spécialité torréfiés sur place"},
+    {"id": "lkhU7QNqtUPQZIqpTdU7", "name": "Café des Arts - Cadeau 1", "category": "Café & Boissons", "price": 100.0, "reason": "Café grand cru & gourmandise artisanale"},
+    {"id": "w7EAdnkGEiNgQI7W4E4P", "name": "Café des Arts - Cadeau 2", "category": "Café & Boissons", "price": 250.0, "reason": "Pack dégustation grains rares & pâtisseries"},
+    {"id": "XSKc1itTnzphAq0jT7qG", "name": "Café des Arts - Cadeau Premium", "category": "Café & Boissons", "price": 500.0, "reason": "Expérience barista privée & torréfaction exclusive"},
+    {"id": "seller_x0K9TGlB7Tkr69YZ8tME", "name": "Bistrot Chez Marcel - Formule Bistrot", "category": "Restauration & Gastronomie", "price": 45.0, "reason": "Cuisine bistronomique maison avec produits frais"},
+    {"id": "s4RjAh8MFPuafjwPsept", "name": "Bistrot Chez Marcel - Cadeau 1", "category": "Restauration & Gastronomie", "price": 100.0, "reason": "Menu déjeuner terroir & dessert maison"},
+    {"id": "fcyBFSOZsPTqlXejhWbv", "name": "Bistrot Chez Marcel - Cadeau 2", "category": "Restauration & Gastronomie", "price": 250.0, "reason": "Dîner dégustation pour deux avec accords mets & vins"},
+    {"id": "jVWsdRTQOHuMUHvi8wsL", "name": "Bistrot Chez Marcel - Cadeau Premium", "category": "Restauration & Gastronomie", "price": 500.0, "reason": "Table du chef et menu d'exception pour 4 personnes"},
+    {"id": "seller_MNveRulwhmSG1MSOXLTA", "name": "Yoga Studio Lotus - Pass Séance", "category": "Yoga & Fitness", "price": 80.0, "reason": "Cours de yoga Vinyasa et méditation guidée"},
+    {"id": "eSCOStSs3dErO7Qyyolq", "name": "Yoga Studio Lotus - Cadeau 1", "category": "Yoga & Fitness", "price": 100.0, "reason": "Séance découverte yoga & thé infusion bio"},
+    {"id": "z7MbHiOpJ6R0JEDKyTmv", "name": "Yoga Studio Lotus - Cadeau 2", "category": "Yoga & Fitness", "price": 250.0, "reason": "Carnet 5 cours de yoga & serviette mat de yoga"},
+    {"id": "0k6ScHdsTsZ8RgifcFmC", "name": "Yoga Studio Lotus - Cadeau Premium", "category": "Yoga & Fitness", "price": 500.0, "reason": "Abonnement mensuel illimité & atelier bien-être"},
+    {"id": "seller_5kMQCtbAh7ziru8vvqMX", "name": "Librairie La Plume - Chèque Lecture", "category": "Livres & Culture", "price": 35.0, "reason": "Romans, beaux livres et papeterie artisanale"},
+    {"id": "kMtsYfZPJpsA5w3x4Gxb", "name": "Librairie La Plume - Cadeau 1", "category": "Livres & Culture", "price": 100.0, "reason": "Roman coup de cœur libraire & tote bag littéraire"},
+    {"id": "OLz9shdDjP62HdIzdqhj", "name": "Librairie La Plume - Cadeau 2", "category": "Livres & Culture", "price": 250.0, "reason": "Coffret club de lecture & carnet en cuir fait main"},
+    {"id": "mU8w5cn0u5gb16jc5Kv3", "name": "Librairie La Plume - Cadeau Premium", "category": "Livres & Culture", "price": 500.0, "reason": "Édition reliée de collection numérotée"},
+    {"id": "seller_84IQH4GvjJRSmNtVNro2", "name": "Salon Coiffure Élégance - Bon Coiffure", "category": "Coiffure & Beauté", "price": 65.0, "reason": "Coupes tendance et soins capillaires professionnels"},
+    {"id": "sGY3C2eOM06dWT0y3OOB", "name": "Salon Coiffure Élégance - Cadeau 1", "category": "Coiffure & Beauté", "price": 100.0, "reason": "Shampooing traitant, coupe & coiffage styliste"},
+    {"id": "qMZVR3E9xRWpgZr1iV8B", "name": "Salon Coiffure Élégance - Cadeau 2", "category": "Coiffure & Beauté", "price": 250.0, "reason": "Soin botox capillaire & brushing haute tenue"},
+    {"id": "H4QLl9QCGmbWuyUbmgHY", "name": "Salon Coiffure Élégance - Cadeau Premium", "category": "Coiffure & Beauté", "price": 500.0, "reason": "Relooking complet, balayage sur mesure & rituel spa"},
+    {"id": "seller_FwD3HJoKyrbmEYYmdhQj", "name": "Boulangerie Le Fournil - Pass Quotidien", "category": "Boulangerie & Pâtisserie", "price": 15.0, "reason": "Pain artisanal au levain et viennoiseries pur beurre"},
+    {"id": "qpXc5hcHPOEVBljOlOAE", "name": "Boulangerie Le Fournil - Cadeau 1", "category": "Boulangerie & Pâtisserie", "price": 100.0, "reason": "Panier petit-déjeuner gourmand & brioche maison"},
+    {"id": "toDOE5C3VEgPRqfNiIu7", "name": "Boulangerie Le Fournil - Cadeau 2", "category": "Boulangerie & Pâtisserie", "price": 250.0, "reason": "Sélection pâtisseries fines & pains spéciaux pour la semaine"},
+    {"id": "4kkePyezaMGGqbWbad3u", "name": "Boulangerie Le Fournil - Cadeau Premium", "category": "Boulangerie & Pâtisserie", "price": 500.0, "reason": "Atelier boulangerie privée & corbeille artisanale"},
+    {"id": "seller_ecQwP1oRxxhfoPRcEtSP", "name": "Fleuriste Pétales - Bouquet Signature", "category": "Fleurs & Décoration", "price": 40.0, "reason": "Compositions florales de saison et plantes d'intérieur"},
+    {"id": "YUNdUVw4YRw81aQ1FeBv", "name": "Fleuriste Pétales - Cadeau 1", "category": "Fleurs & Décoration", "price": 100.0, "reason": "Bouquet champêtre de fleurs fraîches locales"},
+    {"id": "iD8WOpEx9pCwB8PM1BnJ", "name": "Fleuriste Pétales - Cadeau 2", "category": "Fleurs & Décoration", "price": 250.0, "reason": "Centre de table floral d'exception & vase artisanal"},
+    {"id": "PIeqHk8NdsQxXKmm9vtH", "name": "Fleuriste Pétales - Cadeau Premium", "category": "Fleurs & Décoration", "price": 500.0, "reason": "Abonnement floral trimestriel livré à domicile"},
 ]
 
 DEMO_CUSTOMERS = [
-    {"id": "cus_001", "name": "Sophie Martin", "email": "sophie.martin@email.com", "segment": "Loyal", "health_score": 92, "frequency": 28, "monetary": 1284.0, "recency_days": 2},
-    {"id": "cus_002", "name": "Lucas Bernard", "email": "lucas.bernard@email.com", "segment": "At risk", "health_score": 48, "frequency": 14, "monetary": 736.0, "recency_days": 19},
-    {"id": "cus_003", "name": "Emma Dubois", "email": "emma.dubois@email.com", "segment": "Loyal", "health_score": 88, "frequency": 34, "monetary": 2104.0, "recency_days": 4},
-    {"id": "cus_004", "name": "Thomas Petit", "email": "thomas.petit@email.com", "segment": "Inactive", "health_score": 21, "frequency": 5, "monetary": 214.0, "recency_days": 58},
-    {"id": "cus_005", "name": "Camille Leroy", "email": "camille.leroy@email.com", "segment": "New", "health_score": 64, "frequency": 8, "monetary": 408.0, "recency_days": 6},
+    {"id": "4bvUmQBFO9r13kl8Bwr0RkCwwLeh", "name": "Alexis Bellurier", "email": "alexis.bellurier@loyum.com", "segment": "At risk", "health_score": 62, "frequency": 8, "monetary": 435.0, "recency_days": 20},
+    {"id": "pc6RLlbo0fFeWaVUqG2KVasfSq8Z", "name": "Margaux Mercier", "email": "margaux.mercier@loyum.com", "segment": "Loyal", "health_score": 98, "frequency": 11, "monetary": 1398.0, "recency_days": 7},
+    {"id": "nImYJKL1sxnz5KucCaXruPcnSwvy", "name": "Julie Petit", "email": "julie.petit@loyum.com", "segment": "Loyal", "health_score": 94, "frequency": 10, "monetary": 788.0, "recency_days": 12},
+    {"id": "CSMCyM4CU7TgZ0ieQCwpMSW3xD3p", "name": "Inès Durand", "email": "ines.durand@loyum.com", "segment": "Loyal", "health_score": 96, "frequency": 10, "monetary": 445.0, "recency_days": 6},
+    {"id": "ykNE1wjNlN03OVxJy5mAR2JIiQzL", "name": "Hugo Morel", "email": "hugo.morel@loyum.com", "segment": "Loyal", "health_score": 92, "frequency": 9, "monetary": 481.0, "recency_days": 51},
 ]
 
 FIRST_NAMES = [
     "Alexandre", "Antoine", "Arthur", "Baptiste", "Benjamin", "Charlotte", "Chloé", "Clara", "Clément",
     "Gabriel", "Hugo", "Inès", "Jules", "Léa", "Louis", "Louise", "Manon", "Mathieu", "Maxime", "Nathan",
     "Paul", "Raphaël", "Sarah", "Théo", "Valentin", "Victoire", "Victor", "Zoé", "Adrien", "Alice",
-    "Ambre", "Anna", "Axel", "Basile", "Céleste", "Elena", "Élise", "Émile", "Gaspard", "Jade",
-    "Léon", "Lina", "Margaux", "Marius", "Mila", "Noé", "Robin", "Rose", "Simon", "Timothée"
 ]
 
 LAST_NAMES = [
     "Moreau", "Laurent", "Simon", "Michel", "Lefebvre", "Roux", "David", "Bertrand", "Morel", "Fournier",
     "Girard", "Bonnet", "Dupont", "Lambert", "Fontaine", "Rousseau", "Vincent", "Muller", "Faure", "Andre",
-    "Mercier", "Blanc", "Guerin", "Boyer", "Garnier", "Chevalier", "Francois", "Legrand", "Gauthier", "Garcia",
-    "Perrin", "Robin", "Caron", "Picard", "Marchand", "Brunet", "Gauthier", "Masson", "Dufour", "Blanchard"
 ]
+
+
+def seed_loyum_dataset(conn: DBConnection) -> None:
+    """Seeds the 8 sellers, 24 rewards, 50 users, and 351 transactions from loyum_transactions.json."""
+    data_path = os.path.join(BASE_DIR, "data", "loyum_transactions.json")
+    if not os.path.exists(data_path):
+        return
+
+    try:
+        with open(data_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception:
+        return
+
+    users = data.get("users", {})
+    transactions = data.get("transactions", {})
+
+    cur = conn.cursor()
+    now_iso = datetime.now(timezone.utc).isoformat()
+    ref_date = datetime(2026, 11, 2, tzinfo=timezone.utc)
+
+    # 1. Clear old application data
+    for tbl in ["cart_items", "cart_events", "jobs", "campaigns", "transactions", "customers", "products"]:
+        try:
+            cur.execute(f"DELETE FROM {tbl}")
+        except Exception:
+            pass
+
+    # 2. Ensure default demo user exists
+    cur.execute("SELECT id FROM users WHERE email = ?", ("demo@mindsit.com",))
+    if not cur.fetchone():
+        cur.execute(
+            "INSERT INTO users (id, email, name, role, password_hash, created_at) VALUES (?, ?, ?, ?, ?, ?)",
+            ("usr_001", "demo@mindsit.com", "Amelie Laurent", "Administrator", hash_password("demo123"), now_iso)
+        )
+
+    # 3. Insert Products
+    for p in CORE_PRODUCTS:
+        cur.execute(
+            "INSERT INTO products (id, name, category, price, reason, created_at) VALUES (?, ?, ?, ?, ?, ?)",
+            (p["id"], p["name"], p["category"], p["price"], p["reason"], now_iso)
+        )
+
+    # 4. Compute RFM and insert 50 customers
+    user_tx_map: dict[str, list[tuple[datetime, float]]] = {uid: [] for uid in users}
+    for tx_id, tx in transactions.items():
+        uid = tx.get("userRef", "").replace("users/", "")
+        d_str = tx.get("date") or tx.get("rewardRequestedAt")
+        val = float(tx.get("value", 0.0))
+        if d_str and uid in user_tx_map:
+            try:
+                dt = datetime.fromisoformat(d_str)
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                user_tx_map[uid].append((dt, val))
+            except Exception:
+                user_tx_map[uid].append((ref_date, val))
+
+    for uid, uinfo in users.items():
+        name = uinfo.get("name", uid)
+        parts = name.split()
+        fn = parts[0] if len(parts) > 0 else "user"
+        ln = parts[-1] if len(parts) > 1 else uid[:4]
+        clean_fn = fn.lower().replace("é", "e").replace("è", "e").replace("ë", "e")
+        clean_ln = ln.lower().replace("é", "e").replace("è", "e").replace("ë", "e")
+        email = f"{clean_fn}.{clean_ln}@loyum.com"
+
+        tx_list = user_tx_map.get(uid, [])
+        if tx_list:
+            latest_dt = max(t[0] for t in tx_list)
+            recency = min(abs((ref_date - latest_dt).days), 365)
+            freq = len(tx_list)
+            monetary = round(sum(t[1] for t in tx_list), 2)
+        else:
+            recency = 60
+            freq = 0
+            monetary = 0.0
+
+        # RFM Segment
+        if recency <= 30 and (freq >= 7 or monetary >= 600.0):
+            seg, score = "Loyal", min(98, 70 + freq * 2 + int(monetary // 100))
+        elif recency > 120:
+            seg, score = "Inactive", max(15, 50 - recency // 4)
+        elif recency > 45:
+            seg, score = "At risk", max(28, 70 - recency // 2)
+        elif freq <= 4 and recency <= 45:
+            seg, score = "New", min(76, 50 + freq * 4)
+        else:
+            seg, score = "Growing", min(88, 55 + freq * 2)
+
+        cur.execute(
+            """INSERT INTO customers (id, name, email, segment, health_score, frequency, monetary, recency_days, created_at)
+               VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+            (uid, name, email, seg, score, freq, monetary, recency, now_iso)
+        )
+
+    # 5. Insert transactions
+    for tx_id, tx in transactions.items():
+        uid = tx.get("userRef", "").replace("users/", "")
+        sid = tx.get("sellerRef", "").replace("sellers/", "")
+        amount = float(tx.get("value", 0.0))
+        d_str = tx.get("date") or tx.get("rewardRequestedAt") or now_iso
+        prod_id = tx.get("rewardId") if "rewardId" in tx else f"seller_{sid}"
+
+        cur.execute(
+            "INSERT INTO transactions (id, customer_id, product_id, amount, purchased_at) VALUES (?, ?, ?, ?, ?)",
+            (tx_id, uid, prod_id, amount, d_str)
+        )
+
+    # 6. Insert Campaigns
+    campaign_list = [
+        ("cmp_loyum_01", "Reactivation: 100 YUM Massage & Café", "At risk", "sent", 15, "28%", now_iso),
+        ("cmp_loyum_02", "VIP Privilège: Cadeau 2 Multi-Commerces", "Loyal", "sent", 15, "34%", now_iso),
+        ("cmp_loyum_03", "Bienvenue Loyum: Premier Cadeau Offert", "New", "active", 6, "19%", now_iso),
+        ("cmp_loyum_04", "Escapade Gourmande: Bistrot & Boulangerie", "Growing", "draft", 8, "Ready", now_iso),
+    ]
+    for camp in campaign_list:
+        cur.execute(
+            "INSERT INTO campaigns (campaign_id, name, segment, status, estimated_recipients, lift_rate, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
+            camp
+        )
+
+    conn.commit()
 
 
 def init_db():
@@ -357,110 +450,12 @@ def init_db():
     """)
     conn.commit()
 
-    # Check if data already seeded
-    cur.execute("SELECT COUNT(*) as count FROM users")
+    # Check if Loyum dataset is already loaded
+    cur.execute("SELECT COUNT(*) as count FROM customers WHERE id = '4bvUmQBFO9r13kl8Bwr0RkCwwLeh'")
     res = cur.fetchone()
-    count_val = res["count"] if isinstance(res, dict) else res[0]
+    has_loyum = (res["count"] if isinstance(res, dict) else res[0]) > 0
 
-    if count_val == 0:
-        now_iso = datetime.now(timezone.utc).isoformat()
-        cur.execute(
-            "INSERT INTO users (id, email, name, role, password_hash, created_at) VALUES (?, ?, ?, ?, ?, ?)",
-            ("usr_001", "demo@mindsit.com", "Amelie Laurent", "Administrator", hash_password("demo123"), now_iso)
-        )
+    if not has_loyum:
+        seed_loyum_dataset(conn)
 
-        for p in CORE_PRODUCTS:
-            cur.execute(
-                "INSERT INTO products (id, name, category, price, reason, created_at) VALUES (?, ?, ?, ?, ?, ?)",
-                (p["id"], p["name"], p["category"], p["price"], p["reason"], now_iso)
-            )
-
-        for c in DEMO_CUSTOMERS:
-            cur.execute(
-                "INSERT INTO customers (id, name, email, segment, health_score, frequency, monetary, recency_days, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                (c["id"], c["name"], c["email"], c["segment"], c["health_score"], c["frequency"], c["monetary"], c["recency_days"], now_iso)
-            )
-
-        rng = random.Random(42)
-        total_needed = 248 - len(DEMO_CUSTOMERS)
-        at_risk_needed = 32 - 1
-        inactive_needed = 25 - 1
-        loyal_needed = 70 - 2
-        new_needed = 50 - 1
-        growing_needed = total_needed - (at_risk_needed + inactive_needed + loyal_needed + new_needed)
-
-        segments_pool = (
-            ["At risk"] * at_risk_needed +
-            ["Inactive"] * inactive_needed +
-            ["Loyal"] * loyal_needed +
-            ["New"] * new_needed +
-            ["Growing"] * growing_needed
-        )
-        rng.shuffle(segments_pool)
-
-        now = datetime.now(timezone.utc)
-        product_ids = [p["id"] for p in CORE_PRODUCTS]
-
-        cur.execute("INSERT INTO transactions VALUES (?, ?, ?, ?, ?)", ("tx_001_1", "cus_001", "prod_bundle_01", 64.0, (now - timedelta(days=2)).isoformat()))
-        cur.execute("INSERT INTO transactions VALUES (?, ?, ?, ?, ?)", ("tx_001_2", "cus_001", "prod_spring_02", 89.0, (now - timedelta(days=12)).isoformat()))
-        cur.execute("INSERT INTO transactions VALUES (?, ?, ?, ?, ?)", ("tx_001_3", "cus_001", "prod_home_07", 36.0, (now - timedelta(days=25)).isoformat()))
-        cur.execute("INSERT INTO transactions VALUES (?, ?, ?, ?, ?)", ("tx_002_1", "cus_002", "prod_spring_02", 89.0, (now - timedelta(days=19)).isoformat()))
-        cur.execute("INSERT INTO transactions VALUES (?, ?, ?, ?, ?)", ("tx_002_2", "cus_002", "prod_fash_05", 115.0, (now - timedelta(days=45)).isoformat()))
-        cur.execute("INSERT INTO transactions VALUES (?, ?, ?, ?, ?)", ("tx_003_1", "cus_003", "prod_bundle_01", 64.0, (now - timedelta(days=4)).isoformat()))
-        cur.execute("INSERT INTO transactions VALUES (?, ?, ?, ?, ?)", ("tx_003_2", "cus_003", "prod_acc_03", 48.0, (now - timedelta(days=16)).isoformat()))
-        cur.execute("INSERT INTO transactions VALUES (?, ?, ?, ?, ?)", ("tx_004_1", "cus_004", "prod_home_09", 29.5, (now - timedelta(days=58)).isoformat()))
-        cur.execute("INSERT INTO transactions VALUES (?, ?, ?, ?, ?)", ("tx_005_1", "cus_005", "prod_bundle_01", 64.0, (now - timedelta(days=6)).isoformat()))
-
-        for idx, seg in enumerate(segments_pool, start=6):
-            cid = f"cus_{idx:03d}"
-            fn = rng.choice(FIRST_NAMES)
-            ln = rng.choice(LAST_NAMES)
-            name = f"{fn} {ln}"
-            email = f"{fn.lower().replace('é','e').replace('è','e')}.{ln.lower()}@demo.mindsit.com"
-
-            if seg == "Loyal":
-                recency = rng.randint(1, 9)
-                freq = rng.randint(20, 40)
-                monetary = round(rng.uniform(900.0, 2400.0), 2)
-                score = min(98, 70 + freq)
-            elif seg == "At risk":
-                recency = rng.randint(15, 42)
-                freq = rng.randint(10, 18)
-                monetary = round(rng.uniform(450.0, 950.0), 2)
-                score = max(30, 72 - recency)
-            elif seg == "Inactive":
-                recency = rng.randint(46, 120)
-                freq = rng.randint(3, 8)
-                monetary = round(rng.uniform(120.0, 350.0), 2)
-                score = max(12, 45 - recency // 2)
-            elif seg == "New":
-                recency = rng.randint(1, 10)
-                freq = rng.randint(1, 8)
-                monetary = round(rng.uniform(60.0, 420.0), 2)
-                score = min(76, 45 + freq * 2)
-            else:  # Growing
-                recency = rng.randint(3, 14)
-                freq = rng.randint(9, 19)
-                monetary = round(rng.uniform(380.0, 850.0), 2)
-                score = min(84, 55 + freq)
-
-            cur.execute(
-                "INSERT INTO customers (id, name, email, segment, health_score, frequency, monetary, recency_days, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                (cid, name, email, seg, score, freq, monetary, recency, now_iso)
-            )
-
-            num_tx = min(freq, rng.randint(2, 4))
-            for t_i in range(num_tx):
-                t_prod = rng.choice(product_ids)
-                t_date = (now - timedelta(days=recency + t_i * 7)).isoformat()
-                cur.execute(
-                    "INSERT INTO transactions VALUES (?, ?, ?, ?, ?)",
-                    (f"tx_{idx}_{t_i}", cid, t_prod, round(rng.uniform(25.0, 120.0), 2), t_date)
-                )
-
-        cur.execute("INSERT INTO campaigns VALUES (?, ?, ?, ?, ?, ?, ?)", ("cmp_1001", "Spring loyalty preview", "Loyal", "sent", 68, "25%", (now - timedelta(days=2)).isoformat()))
-        cur.execute("INSERT INTO campaigns VALUES (?, ?, ?, ?, ?, ?, ?)", ("cmp_1002", "Welcome reward", "New", "sent", 49, "18%", (now - timedelta(days=9)).isoformat()))
-        cur.execute("INSERT INTO campaigns VALUES (?, ?, ?, ?, ?, ?, ?)", ("cmp_1003", "At-risk winback", "At risk", "draft", 32, "Ready", now_iso))
-
-    conn.commit()
     conn.close()

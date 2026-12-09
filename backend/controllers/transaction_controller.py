@@ -153,22 +153,55 @@ def parse_and_upload_transactions(content: bytes, background_tasks: BackgroundTa
 
     parsed_transactions = []
     if text.startswith("[") or text.startswith("{"):
-        data = json.loads(text)
-        if isinstance(data, dict):
-            data = [data]
-        for item in data:
+        raw_json = json.loads(text)
+        if isinstance(raw_json, dict) and "transactions" in raw_json:
+            tx_source = raw_json["transactions"]
+        else:
+            tx_source = raw_json
+
+        if isinstance(tx_source, dict):
+            tx_list = list(tx_source.values())
+        else:
+            tx_list = tx_source if isinstance(tx_source, list) else [tx_source]
+
+        for item in tx_list:
+            if not isinstance(item, dict):
+                continue
+            uid = item.get("customer_id") or item.get("customerId") or item.get("customer")
+            if not uid and "userRef" in item:
+                uid = str(item["userRef"]).replace("users/", "")
+            if not uid:
+                uid = "usr_unknown"
+
+            pid = item.get("product_id") or item.get("productId") or item.get("product")
+            if not pid:
+                if "rewardId" in item:
+                    pid = item["rewardId"]
+                elif "sellerRef" in item:
+                    sid = str(item["sellerRef"]).replace("sellers/", "")
+                    pid = f"seller_{sid}"
+                else:
+                    pid = "seller_oHBvRPOIvGrv5iFlbCBF"
+
+            try:
+                amt = float(item.get("amount") or item.get("value") or item.get("price") or item.get("spend") or 50.0)
+            except Exception:
+                amt = 50.0
+
+            date_val = str(item.get("purchased_at") or item.get("date") or item.get("rewardRequestedAt") or datetime.now(timezone.utc).isoformat())
+
             parsed_transactions.append({
-                "customer_id": str(item.get("customer_id") or item.get("customerId") or item.get("customer") or "cus_unknown"),
-                "product_id": str(item.get("product_id") or item.get("productId") or item.get("product") or "prod_bundle_01"),
-                "amount": float(item.get("amount") or item.get("price") or item.get("spend") or 50.0),
-                "purchased_at": str(item.get("purchased_at") or item.get("date") or datetime.now(timezone.utc).isoformat()),
+                "customer_id": str(uid).strip(),
+                "product_id": str(pid).strip(),
+                "amount": amt,
+                "purchased_at": date_val.strip(),
             })
     else:
         reader = csv.DictReader(io.StringIO(text))
         for row in reader:
             cid = row.get("customer_id") or row.get("customerId") or row.get("customer") or row.get("Customer ID") or "cus_unknown"
-            pid = row.get("product_id") or row.get("productId") or row.get("product") or row.get("Product ID") or "prod_bundle_01"
-            amount_val = row.get("amount") or row.get("price") or row.get("spend") or row.get("Amount") or "50.0"
+            pid = row.get("product_id") or row.get("productId") or row.get("product") or row.get("Product ID") or "seller_oHBvRPOIvGrv5iFlbCBF"
+            amount_val = row.get("amount") or row.get("value") or row.get("price") or row.get("spend") or row.get("Amount") or "50.0"
             date_val = row.get("purchased_at") or row.get("date") or row.get("Purchased At") or datetime.now(timezone.utc).isoformat()
             try:
                 amt = float(str(amount_val).replace("$", "").replace(",", "").strip())
@@ -205,14 +238,14 @@ def parse_and_upload_transactions(content: bytes, background_tasks: BackgroundTa
 def get_sample_transactions() -> list[dict[str, Any]]:
     now = datetime.now(timezone.utc)
     return [
-        {"customer_id": "cus_002", "product_id": "prod_bundle_01", "amount": 64.00, "purchased_at": now.isoformat()},
-        {"customer_id": "cus_002", "product_id": "prod_reward_04", "amount": 42.50, "purchased_at": now.isoformat()},
-        {"customer_id": "cus_004", "product_id": "prod_spring_02", "amount": 89.00, "purchased_at": now.isoformat()},
-        {"customer_id": "cus_001", "product_id": "prod_fash_05", "amount": 115.00, "purchased_at": now.isoformat()},
-        {"customer_id": "cus_003", "product_id": "prod_home_07", "amount": 36.00, "purchased_at": now.isoformat()},
-        {"customer_id": "cus_005", "product_id": "prod_acc_03", "amount": 48.00, "purchased_at": now.isoformat()},
-        {"customer_id": "cus_101", "product_id": "prod_bundle_01", "amount": 64.00, "purchased_at": now.isoformat()},
-        {"customer_id": "cus_102", "product_id": "prod_spring_02", "amount": 89.00, "purchased_at": now.isoformat()},
+        {"customer_id": "4bvUmQBFO9r13kl8Bwr0RkCwwLeh", "product_id": "seller_x0K9TGlB7Tkr69YZ8tME", "amount": 38.00, "purchased_at": now.isoformat()},
+        {"customer_id": "pc6RLlbo0fFeWaVUqG2KVasfSq8Z", "product_id": "iuPKdYR7osjOrU1xxDO0", "amount": 100.00, "purchased_at": now.isoformat()},
+        {"customer_id": "CSMCyM4CU7TgZ0ieQCwpMSW3xD3p", "product_id": "seller_DrppGDZuVz3GPMMicIbL", "amount": 28.00, "purchased_at": now.isoformat()},
+        {"customer_id": "nImYJKL1sxnz5KucCaXruPcnSwvy", "product_id": "iuPKdYR7osjOrU1xxDO0", "amount": 100.00, "purchased_at": now.isoformat()},
+        {"customer_id": "ykNE1wjNlN03OVxJy5mAR2JIiQzL", "product_id": "s4RjAh8MFPuafjwPsept", "amount": 100.00, "purchased_at": now.isoformat()},
+        {"customer_id": "3BIAWyyPlUBLQDIvahHvEecxXglG", "product_id": "eSCOStSs3dErO7Qyyolq", "amount": 100.00, "purchased_at": now.isoformat()},
+        {"customer_id": "4bvUmQBFO9r13kl8Bwr0RkCwwLeh", "product_id": "seller_5kMQCtbAh7ziru8vvqMX", "amount": 34.00, "purchased_at": now.isoformat()},
+        {"customer_id": "rxvD6mvf155SxzOmzWOoMnQrwuxq", "product_id": "iuPKdYR7osjOrU1xxDO0", "amount": 100.00, "purchased_at": now.isoformat()},
     ]
 
 

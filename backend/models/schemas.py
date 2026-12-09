@@ -53,12 +53,16 @@ class ProductCreate(BaseModel):
 class Recommendation(BaseModel):
     customer_id: str
     product_id: str
+    product_name: str | None = None
+    category: str | None = None
+    price: float | None = None
     reason: str
     confidence: float
 
 
 class CustomerHealth(BaseModel):
     id: str
+    customer_id: str | None = None
     name: str
     segment: str
     health_score: int

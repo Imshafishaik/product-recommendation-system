@@ -41,7 +41,8 @@ def get_overview_metrics(time_range: str = "30d") -> dict[str, Any]:
     conn.close()
 
     multiplier = {"7d": 0.28, "30d": 1.0, "90d": 2.85, "all": 3.9}.get(time_range, 1.0)
-    rev_influenced = int(round(18420 * multiplier))
+    base_rev = total_tx_sum if total_tx_sum > 0 else 18420.0
+    rev_influenced = int(round(base_rev * multiplier))
 
     return {
         "active_customers": total_customers,

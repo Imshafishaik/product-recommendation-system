@@ -26,20 +26,20 @@ _MODEL_CACHE: dict[str, Any] = {
 
 
 def segment_for(recency_days: int, frequency: int, monetary: float) -> tuple[str, int]:
-    """Calculates customer segment and health score based on RFM metrics."""
-    if recency_days <= 10 and frequency >= 20:
-        score = min(98, 70 + frequency)
+    """Calculates customer segment and health score based on calibrated RFM metrics."""
+    if recency_days <= 30 and (frequency >= 7 or monetary >= 600.0):
+        score = min(98, 70 + frequency * 2 + int(monetary // 100))
         return "Loyal", score
-    if recency_days > 45:
-        score = max(12, 45 - recency_days // 2)
+    if recency_days > 120:
+        score = max(15, 50 - recency_days // 4)
         return "Inactive", score
-    if recency_days > 14:
-        score = max(30, 72 - recency_days)
+    if recency_days > 45:
+        score = max(28, 70 - recency_days // 2)
         return "At risk", score
-    if frequency <= 8:
-        score = min(76, 45 + frequency * 2)
+    if frequency <= 4 and recency_days <= 45:
+        score = min(76, 50 + frequency * 4)
         return "New", score
-    score = min(84, 55 + frequency)
+    score = min(88, 55 + frequency * 2)
     return "Growing", score
 
 
@@ -193,14 +193,17 @@ def get_shopper_recommendations(customer_id: str, cart_product_ids: list[str], l
             reason = f"Complements your purchase of {past_name}"
         else:
             if segment == "At risk":
-                affinity_score = 0.75 if cand["category"] == "Rewards" else 0.5
-                reason = "Popular reactivation reward for your customer profile"
+                affinity_score = 0.82 if ("Cadeau 1" in cand["name"] or cand["price"] <= 100) else 0.55
+                reason = "Sélection winback recommandée pour réactiver votre profil"
             elif segment == "Loyal":
-                affinity_score = 0.85 if cand["category"] in ["Fashion", "Lifestyle"] else 0.6
-                reason = "Popular with loyal customers in your segment"
+                affinity_score = 0.88 if ("Cadeau 2" in cand["name"] or cand["price"] >= 200) else 0.65
+                reason = "Privilège exclusif recommandé pour nos clients fidèles"
+            elif segment == "New":
+                affinity_score = 0.78 if cand["price"] <= 100 else 0.50
+                reason = "Offre de bienvenue populaire auprès des nouveaux membres"
             else:
-                affinity_score = 0.65
-                reason = "A trending favorite across the catalog"
+                affinity_score = 0.70
+                reason = "Coup de cœur tendance à découvrir dans le réseau Loyum"
 
         scored_candidates.append({
             "id": cand["id"],
@@ -225,13 +228,16 @@ def get_customer_recommendations(customer_id: str, limit: int = 2) -> list[dict[
 
     shopper_recs = get_shopper_recommendations(customer_id=customer_id, cart_product_ids=cart_product_ids, limit=limit)
     results = []
-    base_confidences = [0.86, 0.78, 0.72]
+    base_confidences = [0.88, 0.81, 0.75]
 
     for idx, rec in enumerate(shopper_recs):
         confidence = base_confidences[idx] if idx < len(base_confidences) else 0.70
         results.append({
             "customer_id": customer_id,
             "product_id": rec["id"],
+            "product_name": rec.get("name", rec["id"]),
+            "category": rec.get("category", "Récompense"),
+            "price": rec.get("price", 100.0),
             "reason": rec["reason"],
             "confidence": confidence,
         })
