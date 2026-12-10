@@ -5,6 +5,7 @@ import json
 import random
 from datetime import datetime, timedelta, timezone
 from typing import Any
+from urllib.parse import urlparse, unquote
 
 # Ensure local venv site-packages is in sys.path
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -21,16 +22,31 @@ except ImportError:
 
 import sqlite3
 
-# Database configuration
-RAW_DB_URL = os.getenv("DATABASE_URL", "postgresql://localhost:5432/loyum_db")
+# ─────────────────────────────────────────────────────────────
+# Database configuration (Aiven PostgreSQL)
+# Set DATABASE_URL in your environment, e.g.:
+#   export DATABASE_URL="postgres://avnadmin:YOUR_PASSWORD@pg-1497dd42-awsacc7860-f268.f.aivencloud.com:13613/defaultdb?sslmode=require"
+# ─────────────────────────────────────────────────────────────
+RAW_DB_URL = os.getenv("DATABASE_URL", "")
 if RAW_DB_URL.startswith("jdbc:"):
     RAW_DB_URL = RAW_DB_URL[5:]
 
-PG_HOST = os.getenv("POSTGRES_HOST", "localhost")
-PG_PORT = int(os.getenv("POSTGRES_PORT", "5432"))
-PG_USER = os.getenv("POSTGRES_USER", "postgres")
-PG_PASSWORD = os.getenv("POSTGRES_PASSWORD", "")
-PG_DB = os.getenv("POSTGRES_DB", "loyum_db")
+if RAW_DB_URL:
+    _parsed = urlparse(RAW_DB_URL)
+    PG_HOST = _parsed.hostname
+    PG_PORT = _parsed.port or 5432
+    PG_USER = unquote(_parsed.username or "avnadmin")
+    PG_PASSWORD = unquote(_parsed.password or "")
+    PG_DB = (_parsed.path or "/defaultdb").lstrip("/") or "defaultdb"
+else:
+    PG_HOST = os.getenv("POSTGRES_HOST", "pg-1497dd42-awsacc7860-f268.f.aivencloud.com")
+    PG_PORT = int(os.getenv("POSTGRES_PORT", "13613"))
+    PG_USER = os.getenv("POSTGRES_USER", "avnadmin")
+    PG_PASSWORD = os.getenv("POSTGRES_PASSWORD", "")
+    PG_DB = os.getenv("POSTGRES_DB", "defaultdb")
+
+# Aiven requires SSL
+PG_SSLMODE = os.getenv("POSTGRES_SSLMODE", "require")
 
 SQLITE_PATH = os.path.join(BASE_DIR, "recommendation_engine.db")
 
@@ -141,24 +157,28 @@ class SQLiteCursorWrapper:
 
 
 def get_db() -> DBConnection:
-    """Returns an active connection to PostgreSQL loyum_db, falling back to SQLite if needed."""
+    """Returns an active connection to the Aiven PostgreSQL database,
+    falling back to local SQLite if PostgreSQL is unavailable."""
     if HAS_PSYCOPG2:
-        for user in [PG_USER, "shafi"]:
-            try:
-                conn_kwargs: dict[str, Any] = {
-                    "dbname": PG_DB,
-                    "host": PG_HOST,
-                    "port": PG_PORT,
-                    "user": user,
-                    "connect_timeout": 3,
-                }
-                if PG_PASSWORD:
-                    conn_kwargs["password"] = PG_PASSWORD
+        try:
+            conn_kwargs: dict[str, Any] = {
+                "dbname": PG_DB,
+                "host": PG_HOST,
+                "port": PG_PORT,
+                "user": PG_USER,
+                "sslmode": PG_SSLMODE,
+                "connect_timeout": 10,
+            }
+            if PG_PASSWORD:
+                conn_kwargs["password"] = PG_PASSWORD
 
-                pg_conn = psycopg2.connect(**conn_kwargs)
-                return DBConnection(pg_conn, is_postgres=True)
-            except Exception:
-                continue
+            pg_conn = psycopg2.connect(**conn_kwargs)
+            return DBConnection(pg_conn, is_postgres=True)
+        except Exception as e:
+            # Print the reason so a failed Aiven connection is not hidden
+            print(f"[DB] PostgreSQL (Aiven) connection failed: {e}", file=sys.stderr)
+    else:
+        print("[DB] psycopg2 is not installed, using SQLite fallback.", file=sys.stderr)
 
     # Fallback to local SQLite if PostgreSQL is unavailable
     sqlite_conn = sqlite3.connect(SQLITE_PATH)
@@ -357,7 +377,7 @@ def seed_loyum_dataset(conn: DBConnection) -> None:
 
 
 def init_db():
-    """Initializes tables and seeds dataset in the active database (loyum_db on PostgreSQL)."""
+    """Initializes tables and seeds dataset in the active database (Aiven PostgreSQL)."""
     conn = get_db()
     cur = conn.cursor()
 
