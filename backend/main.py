@@ -1,6 +1,7 @@
 import os
 import sys
 
+
 # Ensure backend root and local venv site-packages are in sys.path
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 if BASE_DIR not in sys.path:
@@ -30,6 +31,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "https://product-recomm-system.sshafe01.workers.dev",
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "http://localhost:3000",
