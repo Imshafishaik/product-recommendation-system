@@ -5,8 +5,8 @@ import { API_BASE } from '../constants'
 export default function LoginPage({ onLogin }) {
   const [mode, setMode] = useState('login')
   const [name, setName] = useState('')
-  const [email, setEmail] = useState('demo@mindsit.com')
-  const [password, setPassword] = useState('demo123')
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
 
@@ -16,17 +16,36 @@ export default function LoginPage({ onLogin }) {
     setLoading(true)
     try {
       const endpoint = mode === 'login' ? '/auth/login' : '/auth/signup'
-      const body = mode === 'login' ? { email, password } : { name, email, password }
+      const body =
+        mode === 'login'
+          ? { email: email.trim(), password }
+          : { name: name.trim(), email: email.trim(), password }
       const response = await fetch(`${API_BASE}${endpoint}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(body),
       })
-      const result = await response.json()
-      if (!response.ok) throw new Error(result.detail || 'Unable to sign in')
+      const rawText = await response.text()
+      let result = null
+      try {
+        result = rawText ? JSON.parse(rawText) : null
+      } catch {
+        result = null
+      }
+      if (!response.ok) {
+        throw new Error(
+          result?.detail ||
+            (response.status >= 500
+              ? 'Server is waking up or unavailable. Please try again in a moment.'
+              : 'Unable to sign in'),
+        )
+      }
+      if (!result?.access_token) {
+        throw new Error('Authentication server returned an invalid response.')
+      }
       onLogin(result.access_token, result.user)
     } catch (requestError) {
-      setError(requestError.message)
+      setError(requestError.message || 'Unable to connect to authentication server.')
     } finally {
       setLoading(false)
     }
@@ -65,10 +84,12 @@ export default function LoginPage({ onLogin }) {
             </label>
           )}
           <label>
-            Email
+            {mode === 'login' ? 'User ID or Email' : 'Email'}
             <input
-              type="email"
+              type={mode === 'login' ? 'text' : 'email'}
               value={email}
+              placeholder={mode === 'login' ? 'Enter user ID or email' : 'you@example.com'}
+              autoComplete="username"
               onChange={(event) => setEmail(event.target.value)}
               required
             />
@@ -78,6 +99,8 @@ export default function LoginPage({ onLogin }) {
             <input
               type="password"
               value={password}
+              placeholder="Enter your password"
+              autoComplete={mode === 'login' ? 'current-password' : 'new-password'}
               onChange={(event) => setPassword(event.target.value)}
               minLength={6}
               required
@@ -101,12 +124,6 @@ export default function LoginPage({ onLogin }) {
             {mode === 'login' ? 'Create an account' : 'Sign in'}
           </button>
         </div>
-        {mode === 'login' && (
-          <div className="demo-hint">
-            <span>Demo workspace</span>
-            <strong>demo@mindsit.com · demo123</strong>
-          </div>
-        )}
       </section>
       <div className="auth-art">
         <div className="auth-art-ring ring-one"></div>

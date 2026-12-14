@@ -2,6 +2,7 @@ import base64
 import hashlib
 import hmac
 import json
+import uuid
 from datetime import datetime, timezone
 from typing import Any
 from fastapi import Depends, HTTPException, status
@@ -48,15 +49,18 @@ def current_user(credentials: HTTPAuthorizationCredentials | None = Depends(secu
 
 
 def login_user(email: str, password: str) -> dict[str, Any]:
-    email_clean = email.strip().lower()
+    identifier = email.strip().lower()
     conn = get_db()
     cur = conn.cursor()
-    cur.execute("SELECT id, email, name, role, password_hash FROM users WHERE LOWER(email) = ?", (email_clean,))
+    cur.execute(
+        "SELECT id, email, name, role, password_hash FROM users WHERE LOWER(email) = ? OR LOWER(id) = ?",
+        (identifier, identifier),
+    )
     user_row = cur.fetchone()
     conn.close()
 
     if not user_row or not verify_password(password, user_row["password_hash"]):
-        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid email or password")
+        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid user ID, email, or password")
 
     user_data = {
         "id": user_row["id"],
@@ -86,9 +90,7 @@ def signup_user(name: str, email: str, password: str) -> dict[str, Any]:
         conn.close()
         raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail="An account with this email already exists")
 
-    cur.execute("SELECT COUNT(*) FROM users")
-    user_count = cur.fetchone()[0]
-    user_id = f"usr_{user_count + 1:03d}"
+    user_id = f"usr_{uuid.uuid4().hex[:10]}"
     now_iso = datetime.now(timezone.utc).isoformat()
     pwd_hash = hash_password(password)
 

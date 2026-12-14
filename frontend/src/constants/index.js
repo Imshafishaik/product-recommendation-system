@@ -26,8 +26,13 @@ export const shopperProducts = [
   { id: 'sGY3C2eOM06dWT0y3OOB', name: 'Salon Coiffure Élégance - Cadeau 1', category: 'Coiffure & Beauté', price: 100, reason: 'Shampooing traitant, coupe & coiffage styliste' },
 ]
 
-export const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8000'
+export const API_BASE =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD
+    ? 'https://product-recommendation-system-t0cs.onrender.com'
+    : 'http://localhost:8000')
 export const AUTH_TOKEN_KEY = 'mindsit_access_token'
+export const AUTH_USER_KEY = 'mindsit_auth_user'
 
 export function authHeaders(json = false) {
   const token = localStorage.getItem(AUTH_TOKEN_KEY)

@@ -5,6 +5,7 @@ import './App.css'
 import {
   API_BASE,
   AUTH_TOKEN_KEY,
+  AUTH_USER_KEY,
   authHeaders,
   customerTone,
   initialCustomers,
@@ -34,7 +35,14 @@ import {
 
 function App() {
   const [token, setToken] = useState(() => localStorage.getItem(AUTH_TOKEN_KEY))
-  const [user, setUser] = useState(null)
+  const [user, setUser] = useState(() => {
+    try {
+      const saved = localStorage.getItem(AUTH_USER_KEY)
+      return saved ? JSON.parse(saved) : null
+    } catch {
+      return null
+    }
+  })
   const [activeTab, setActiveTab] = useState('Overview')
   const [segment, setSegment] = useState('All segments')
   const [search, setSearch] = useState('')
@@ -68,11 +76,30 @@ function App() {
     setTimeout(() => setToastMessage(null), 3800)
   }
 
+  const handleSignOut = () => {
+    localStorage.removeItem(AUTH_TOKEN_KEY)
+    localStorage.removeItem(AUTH_USER_KEY)
+    setToken(null)
+    setUser(null)
+    setActiveTab('Overview')
+    setSegment('All segments')
+    setSearch('')
+    setSentCampaign(false)
+    setSelectedCustomer(null)
+    setShowNotifications(false)
+    setShowDateMenu(false)
+    setShowHelpModal(false)
+    setShowImportModal(false)
+    setShowCreateCampaign(false)
+    setShowAddProductModal(false)
+  }
+
   const loadDashboard = async (rangeKey = '30d') => {
     if (!token) return
     try {
-      const [customersResponse, overviewResponse, campaignsResponse, recsResponse, catalogResponse] =
+      const [meResponse, customersResponse, overviewResponse, campaignsResponse, recsResponse, catalogResponse] =
         await Promise.all([
+          fetch(`${API_BASE}/auth/me`, { headers: authHeaders() }),
           fetch(`${API_BASE}/api/v1/customers`, { headers: authHeaders() }),
           fetch(`${API_BASE}/api/v1/overview?time_range=${rangeKey}`, { headers: authHeaders() }),
           fetch(`${API_BASE}/api/v1/campaigns`, { headers: authHeaders() }),
@@ -80,10 +107,19 @@ function App() {
           fetch(`${API_BASE}/api/v1/catalog`, { headers: authHeaders() }),
         ])
 
-      if (customersResponse.status === 401 || overviewResponse.status === 401) {
-        localStorage.removeItem(AUTH_TOKEN_KEY)
-        setToken(null)
+      if (
+        meResponse.status === 401 ||
+        customersResponse.status === 401 ||
+        overviewResponse.status === 401
+      ) {
+        handleSignOut()
         return
+      }
+
+      if (meResponse.ok) {
+        const currentUser = await meResponse.json()
+        setUser(currentUser)
+        localStorage.setItem(AUTH_USER_KEY, JSON.stringify(currentUser))
       }
 
       if (customersResponse.ok) {
@@ -181,6 +217,9 @@ function App() {
       <LoginPage
         onLogin={(nextToken, nextUser) => {
           localStorage.setItem(AUTH_TOKEN_KEY, nextToken)
+          if (nextUser) {
+            localStorage.setItem(AUTH_USER_KEY, JSON.stringify(nextUser))
+          }
           setToken(nextToken)
           setUser(nextUser)
         }}
@@ -280,10 +319,7 @@ function App() {
           setShowNotifications={setShowNotifications}
           metrics={metrics}
           confidence={confidence}
-          onSignOut={() => {
-            localStorage.removeItem(AUTH_TOKEN_KEY)
-            setToken(null)
-          }}
+          onSignOut={handleSignOut}
         />
 
         {/* OVERVIEW TAB */}

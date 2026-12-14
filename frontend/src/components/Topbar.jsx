@@ -1,4 +1,5 @@
-import { Bell } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { Bell, LogOut } from 'lucide-react'
 
 export default function Topbar({
   user,
@@ -8,19 +9,46 @@ export default function Topbar({
   confidence,
   onSignOut,
 }) {
+  const [showProfileMenu, setShowProfileMenu] = useState(false)
+  const actionsRef = useRef(null)
+
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (actionsRef.current && !actionsRef.current.contains(event.target)) {
+        setShowProfileMenu(false)
+        setShowNotifications(false)
+      }
+    }
+    document.addEventListener('mousedown', handleClickOutside)
+    return () => document.removeEventListener('mousedown', handleClickOutside)
+  }, [setShowNotifications])
+
+  const displayName = user?.name || 'User'
+  const firstName = displayName.split(' ')[0] || 'User'
+  const initials =
+    displayName
+      .split(' ')
+      .filter(Boolean)
+      .map((part) => part[0].toUpperCase())
+      .join('')
+      .slice(0, 2) || 'AL'
+
   return (
     <header className="topbar">
       <div>
         {/* <span className="eyebrow">MONDAY, 16 JUNE 2025</span> */}
         <h1>
-          Welcome, {user?.name?.split(' ')[0] || 'Amelie'} <span className="wave">✦</span>
+          Welcome, {firstName} <span className="wave">✦</span>
         </h1>
       </div>
-      <div className="top-actions" style={{ position: 'relative' }}>
+      <div className="top-actions" style={{ position: 'relative' }} ref={actionsRef}>
         <button
           className="icon-button"
           aria-label="Notifications"
-          onClick={() => setShowNotifications(!showNotifications)}
+          onClick={() => {
+            setShowProfileMenu(false)
+            setShowNotifications(!showNotifications)
+          }}
         >
           <Bell size={19} />
           <span className="notification-dot"></span>
@@ -62,12 +90,44 @@ export default function Topbar({
         )}
 
         <button
+          type="button"
           className="top-avatar"
-          title="Click to sign out"
-          onClick={onSignOut}
+          aria-label="Account profile"
+          aria-expanded={showProfileMenu}
+          title={`${displayName}${user?.email ? ` (${user.email})` : ''}`}
+          onClick={() => {
+            setShowNotifications(false)
+            setShowProfileMenu((prev) => !prev)
+          }}
         >
-          AL
+          {initials}
         </button>
+
+        {showProfileMenu && (
+          <div className="profile-popover">
+            <div className="profile-popover-header">
+              <div className="top-avatar">{initials}</div>
+              <div className="profile-popover-info">
+                <strong>{displayName}</strong>
+                <span>{user?.email || 'No email'}</span>
+                <small>{user?.role || 'Member'}{user?.id ? ` · ${user.id}` : ''}</small>
+              </div>
+            </div>
+            <div className="profile-popover-actions">
+              <button
+                type="button"
+                className="outline-button profile-signout-btn"
+                onClick={() => {
+                  setShowProfileMenu(false)
+                  onSignOut()
+                }}
+              >
+                <LogOut size={14} />
+                <span>Sign out</span>
+              </button>
+            </div>
+          </div>
+        )}
       </div>
     </header>
   )
