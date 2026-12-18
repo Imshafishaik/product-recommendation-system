@@ -17,6 +17,10 @@ except ImportError:
     HAS_ML = False
 
 from models.database import get_db
+from services.retention import (
+    detect_segment_drop,
+    trigger_retention_campaigns_for_drops,
+)
 
 _MODEL_CACHE: dict[str, Any] = {
     "product_ids": [],
@@ -251,6 +255,7 @@ def score_and_update_batch(transactions: list[dict[str, Any]]) -> int:
     cur = conn.cursor()
 
     customer_ids = list(set(tx["customer_id"] for tx in transactions))
+    transitions: list[dict[str, Any]] = []
 
     for cid in customer_ids:
         cur.execute("SELECT amount, purchased_at FROM transactions WHERE customer_id = ?", (cid,))
@@ -275,10 +280,13 @@ def score_and_update_batch(transactions: list[dict[str, Any]]) -> int:
         frequency = len(rows)
         segment, health_score = segment_for(recency_days, frequency, monetary)
 
-        cur.execute("SELECT id FROM customers WHERE id = ?", (cid,))
+        cur.execute("SELECT id, segment FROM customers WHERE id = ?", (cid,))
         exists = cur.fetchone()
 
         if exists:
+            drop = detect_segment_drop(exists["segment"], segment)
+            if drop:
+                transitions.append({"customer_id": cid, **drop})
             cur.execute("""
             UPDATE customers
             SET segment = ?, health_score = ?, frequency = ?, monetary = ?, recency_days = ?
@@ -293,5 +301,6 @@ def score_and_update_batch(transactions: list[dict[str, Any]]) -> int:
     conn.commit()
     conn.close()
 
+    trigger_retention_campaigns_for_drops(transitions)
     train_affinity_model()
     return len(customer_ids)
